@@ -1,0 +1,14 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\bin\Debug\net8.0\FichaSocio.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\bin\Debug\net8.0\FichaSocio.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\bin\Debug\net8.0\FichaSocio.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\bin\Debug\net8.0\FichaSocio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\bin\Debug\net8.0\FichaSocio.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\refint\FichaSocio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\FichaSocio.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\FichaSocio\obj\Debug\net8.0\ref\FichaSocio.dll
