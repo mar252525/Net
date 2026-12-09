@@ -1,0 +1,16 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\bin\Debug\net8.0\Biblioteca360.Datos.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\bin\Debug\net8.0\Biblioteca360.Datos.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\bin\Debug\net8.0\Biblioteca360.Datos.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\bin\Debug\net8.0\Biblioteca360.Core.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\bin\Debug\net8.0\Biblioteca360.Core.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.csproj.AssemblyReference.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.sourcelink.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Bibliote.44ED8919.Up2Date
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\refint\Biblioteca360.Datos.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\Biblioteca360.Datos.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Datos\obj\Debug\net8.0\ref\Biblioteca360.Datos.dll

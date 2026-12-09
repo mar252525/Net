@@ -1,0 +1,6 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Consola\obj\Debug\net8.0\Biblioteca360.Consola.csproj.AssemblyReference.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Consola\obj\Debug\net8.0\Biblioteca360.Consola.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Consola\obj\Debug\net8.0\Biblioteca360.Consola.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Consola\obj\Debug\net8.0\Biblioteca360.Consola.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Consola\obj\Debug\net8.0\Biblioteca360.Consola.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Consola\obj\Debug\net8.0\Biblioteca360.Consola.sourcelink.json

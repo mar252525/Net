@@ -1,0 +1,12 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\bin\Debug\net8.0\Biblioteca360.Core.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\bin\Debug\net8.0\Biblioteca360.Core.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\bin\Debug\net8.0\Biblioteca360.Core.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.sourcelink.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\refint\Biblioteca360.Core.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\ref\Biblioteca360.Core.dll
