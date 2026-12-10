@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\maris\\OneDrive\\Escritorio\\Practica\\VisualStudioCode\\Net\\Biblioteca360\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E65B23FB-4E37-47EF-9852-F3ABCF250EDD}|Biblioteca360.Escritorio\\Biblioteca360.Escritorio.csproj|c:\\users\\maris\\onedrive\\escritorio\\practica\\visualstudiocode\\net\\biblioteca360\\biblioteca360.escritorio\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{E65B23FB-4E37-47EF-9852-F3ABCF250EDD}|Biblioteca360.Escritorio\\Biblioteca360.Escritorio.csproj|solutionrelative:biblioteca360.escritorio\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{43943C75-945C-467D-A918-5315FB93E6CB}|Biblioteca360.Consolaa\\Biblioteca360.Consola.csproj|c:\\users\\maris\\onedrive\\escritorio\\practica\\visualstudiocode\\net\\biblioteca360\\biblioteca360.consolaa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43943C75-945C-467D-A918-5315FB93E6CB}|Biblioteca360.Consolaa\\Biblioteca360.Consola.csproj|solutionrelative:biblioteca360.consolaa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,13 +23,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\maris\\OneDrive\\Escritorio\\Practica\\VisualStudioCode\\Net\\Biblioteca360\\Biblioteca360.Escritorio\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "Biblioteca360.Escritorio\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\maris\\OneDrive\\Escritorio\\Practica\\VisualStudioCode\\Net\\Biblioteca360\\Biblioteca360.Escritorio\\MainWindow.xaml",
-              "RelativeToolTip": "Biblioteca360.Escritorio\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-10T11:17:13.543Z",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\maris\\OneDrive\\Escritorio\\Practica\\VisualStudioCode\\Net\\Biblioteca360\\Biblioteca360.Consolaa\\Program.cs",
+              "RelativeDocumentMoniker": "Biblioteca360.Consolaa\\Program.cs",
+              "ToolTip": "C:\\Users\\maris\\OneDrive\\Escritorio\\Practica\\VisualStudioCode\\Net\\Biblioteca360\\Biblioteca360.Consolaa\\Program.cs",
+              "RelativeToolTip": "Biblioteca360.Consolaa\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T12:00:29.06Z",
               "EditorCaption": ""
             }
           ]
