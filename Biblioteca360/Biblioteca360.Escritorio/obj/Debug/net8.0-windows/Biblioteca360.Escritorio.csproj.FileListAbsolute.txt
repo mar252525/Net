@@ -48,11 +48,10 @@ C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\B
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\bin\Debug\net8.0-windows\Biblioteca360.Core.pdb
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\bin\Debug\net8.0-windows\Biblioteca360.Datos.pdb
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.csproj.AssemblyReference.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\MainWindow.baml
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\MainWindow.g.cs
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\App.g.cs
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio_MarkupCompile.cache
-C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio_MarkupCompile.lref
-C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\MainWindow.baml
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.g.resources
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.AssemblyInfoInputs.cache

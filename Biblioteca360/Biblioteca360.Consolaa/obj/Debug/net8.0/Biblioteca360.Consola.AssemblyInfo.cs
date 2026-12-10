@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca360.Consola")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7709030ac2b96b6c07a9fd03fad6c63139a6586c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47d8c1eea9e5c245e29af17869b6ca31ad7a3830")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca360.Consola")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca360.Consola")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
