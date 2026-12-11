@@ -1,6 +1,7 @@
 ﻿using Biblioteca360.Core;
 using Biblioteca360.Datos;
 using Biblioteca360.Servicios;
+using Biblioteca360.Datos;
 
 var servicio = new LibroServicio();
 
@@ -65,3 +66,33 @@ Console.WriteLine($"Prestados: {resumen.Prestados}");
 Console.WriteLine($"Socios activos: {resumen.SociosActivos}");
 Console.WriteLine($"Vencidos: {resumen.Vencidos}");
 
+//Consulta
+
+//=== CONSULTA ADO.NET ===
+Console.WriteLine("\n=== CONSULTA ADO.NET ===");
+
+var consulta = new ConsultasSql();
+
+var librosSql = consulta.BuscarPorAutor("Cervantes");
+
+foreach (var libro in librosSql)
+{
+    Console.WriteLine(
+        $"{libro.Id} | {libro.Titulo} | {libro.Autor}");
+}
+
+
+//=== CONSULTA EF CORE ===
+Console.WriteLine("\n=== CONSULTA EF CORE ===");
+
+using var db = new BibliotecaContext();
+
+var librosEf = db.Libros
+    .Where(l => l.Autor.Contains("Cervantes"))
+    .ToList();
+
+foreach (var libro in librosEf)
+{
+    Console.WriteLine(
+        $"{libro.Id} | {libro.Titulo} | {libro.Autor}");
+}

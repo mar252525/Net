@@ -168,6 +168,45 @@ namespace Biblioteca360.Escritorio
             }
         }
 
+        // Exportar_Click
+        private async void Exportar_Click(
+    object sender, RoutedEventArgs e)
+        {
+            var dialogo = new Microsoft.Win32.SaveFileDialog
+            {
+                Filter = "Archivos JSON (*.json)|*.json",
+                FileName = "catalogo.json"
+            };
+
+            if (dialogo.ShowDialog() != true)
+            {
+                return;
+            }
+
+            var boton = (Button)sender;
+
+            boton.IsEnabled = false;
+
+            try
+            {
+                var servicio = new ExportacionServicio();
+
+                await servicio.ExportarLibrosAsync(
+                    dialogo.FileName);
+
+                MessageBox.Show(
+                    "Catálogo exportado correctamente");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+            finally
+            {
+                boton.IsEnabled = true;
+            }
+        }
+
         // Limpiar los campos del formulario
         private void LimpiarFormulario()
         {

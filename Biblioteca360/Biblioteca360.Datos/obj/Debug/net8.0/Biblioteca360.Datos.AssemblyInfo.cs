@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca360.Datos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47d8c1eea9e5c245e29af17869b6ca31ad7a3830")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+825b68cbf470c90247c1596199b4815e4d383f03")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca360.Datos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca360.Datos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

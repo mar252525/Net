@@ -62,6 +62,11 @@
                         Margin="8,0,0,0"
                         Click="Eliminar_Click"/>
 
+                <Button Content="Exportar JSON"
+                        Width="120"
+                        Margin="8,0,0,0"
+                        Click="Exportar_Click"/>
+
             </StackPanel>
 
         </StackPanel>
