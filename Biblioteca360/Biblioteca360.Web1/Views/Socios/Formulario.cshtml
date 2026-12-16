@@ -1,0 +1,153 @@
+﻿@model Biblioteca360.Web1.Models.SocioFormularioViewModel
+
+@{
+    var accion = ViewData["Accion"] as string ?? "Crear";
+    var id = ViewData["Id"];
+
+    bool editando = accion == "Editar";
+
+    ViewData["Title"] = editando
+        ? "Editar socio"
+        : "Registrar socio";
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+
+        <h1>
+            @(editando ? "Editar socio" : "Registrar socio")
+        </h1>
+
+        <p>Introduce los datos del socio</p>
+
+    </div>
+
+    <div class="biblioteca-panel">
+
+        <form asp-controller="Socios"
+              asp-action="@accion"
+              asp-route-id="@id"
+              method="post">
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger">
+            </div>
+
+            <!-- NOMBRE -->
+
+            <div class="mb-3">
+
+                <label asp-for="Nombre"
+                       class="form-label"></label>
+
+                <input asp-for="Nombre"
+                       class="form-control" />
+
+                <span asp-validation-for="Nombre"
+                      class="text-danger"></span>
+
+            </div>
+
+            <!-- CORREO -->
+
+            <div class="mb-3">
+
+                <label asp-for="Correo"
+                       class="form-label"></label>
+
+                <input asp-for="Correo"
+                       type="email"
+                       class="form-control" />
+
+                <span asp-validation-for="Correo"
+                      class="text-danger"></span>
+
+            </div>
+
+            <!-- TIPO DE SOCIO -->
+            @if (!editando)
+            {
+                <div class="mb-3">
+
+                    <label asp-for="Tipo"
+                           class="form-label"></label>
+
+                    <select asp-for="Tipo"
+                            class="form-select">
+
+                        <option value="General">
+                            General
+                        </option>
+
+                        <option value="Adulto">
+                            Adulto
+                        </option>
+
+                        <option value="Infantil">
+                            Infantil
+                        </option>
+
+                    </select>
+
+                    <span asp-validation-for="Tipo"
+                          class="text-danger"></span>
+
+                </div>
+            }
+            else
+            {
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Tipo de socio
+                    </label>
+
+                    <input type="text"
+                           value="@Model.Tipo"
+                           class="form-control"
+                           readonly />
+
+                </div>
+            }
+
+            <!-- INFORMACIÓN DE TARIFAS -->
+
+            <div class="alert alert-info">
+
+                <strong>Tarifas por retraso</strong>
+
+                <ul class="mb-0">
+                    <li>General: 0,50 €/día</li>
+                    <li>Adulto: 0,50 €/día</li>
+                    <li>Infantil: 0,25 €/día</li>
+                </ul>
+
+            </div>
+
+            <!-- BOTONES -->
+
+            <button type="submit"
+                    class="btn btn-biblioteca">
+
+                @(editando
+                                ? "Actualizar socio"
+                                : "Guardar socio")
+
+            </button>
+
+            <a asp-controller="Socios"
+               asp-action="Index"
+               class="btn btn-secondary">
+                Cancelar
+            </a>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

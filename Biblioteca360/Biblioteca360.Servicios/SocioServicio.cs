@@ -3,6 +3,7 @@ using Biblioteca360.Datos;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,52 +12,82 @@ namespace Biblioteca360.Servicios
 {
     public class SocioServicio
     {
-        //public List<Socio> ObtenerActivos()
-        //{
-        //    using var db = new BibliotecaContext();
-        //    return db.Socios.AsNoTracking().Where(s => s.Activo)
-        //        .OrderBy(s => s.Nombre).ToList();
-        //}
-        //public void Registrar(Socio socio)
-        //{
-        //    if (string.IsNullOrWhiteSpace(socio.Nombre))
-        //        throw new ArgumentException("El nombre es obligatorio");
-        //    using var db = new BibliotecaContext();
-        //    db.Socios.Add(socio);
-        //    db.SaveChanges();
-        //}
+        // OBTENER TODOS LOS SOCIOS
 
-        // Consultar socios activos
+        public List<Socio> ObtenerTodos()
+        {
+            using var db = new BibliotecaContext();
+
+            return db.Socios.AsNoTracking()
+                .OrderBy(s => s.Nombre)
+                .ToList();
+        }
+
+        // OBTENER SOCIOS ACTIVOS
+
         public List<Socio> ObtenerActivos()
         {
             using var db = new BibliotecaContext();
 
             return db.Socios.AsNoTracking()
                 .Where(s => s.Activo)
-                .OrderBy(s => s.Nombre).ToList();
+                .OrderBy(s => s.Nombre)
+                .ToList();
         }
 
-        // Registrar un socio
+        // OBTENER UN SOCIO POR ID
+
+        public Socio? Obtener(int id)
+        {
+            using var db = new BibliotecaContext();
+
+            return db.Socios.AsNoTracking()
+                .SingleOrDefault(s => s.Id == id);
+        }
+
+        // IDENTIFICAR EL TIPO DE SOCIO
+
+        public static string TipoDe(Socio socio)
+        {
+            return socio switch
+            {
+                SocioAdulto => "Adulto",
+
+                SocioInfantil => "Infantil",
+
+                _ => "General"
+            };
+        }
+
+        // REGISTRAR SOCIO
+
         public void Registrar(Socio socio)
         {
-            if (string.IsNullOrWhiteSpace(socio.Nombre))
-                throw new ArgumentException(
-                    "El nombre es obligatorio");
+            Validar(socio);
 
             using var db = new BibliotecaContext();
 
+            socio.Nombre = socio.Nombre.Trim();
+            socio.Correo = socio.Correo.Trim();
+
             db.Socios.Add(socio);
+
             db.SaveChanges();
         }
 
-        // Registrar un socio según su tipo
+        // REGISTRAR SEGÚN EL TIPO DE SOCIO
+
         public void RegistrarPorTipo(
-            string nombre, string correo, string tipo)
+            string nombre,
+            string correo,
+            string tipo)
         {
             Socio socio = tipo switch
             {
                 "Adulto" => new SocioAdulto(),
+
                 "Infantil" => new SocioInfantil(),
+
                 "General" => new Socio(),
 
                 _ => throw new ArgumentException(
@@ -68,6 +99,66 @@ namespace Biblioteca360.Servicios
             socio.Activo = true;
 
             Registrar(socio);
+        }
+
+        // ACTUALIZAR SOCIO
+
+        public void Actualizar(Socio socio)
+        {
+            Validar(socio);
+
+            using var db = new BibliotecaContext();
+
+            var existente = db.Socios.Find(socio.Id)
+                ?? throw new InvalidOperationException(
+                    "El socio no existe");
+
+            existente.Nombre = socio.Nombre.Trim();
+
+            existente.Correo = socio.Correo.Trim();
+
+            db.SaveChanges();
+        }
+
+        // ACTIVAR O DESACTIVAR SOCIO
+
+        public void CambiarEstado(int id, bool activo)
+        {
+            using var db = new BibliotecaContext();
+
+            var socio = db.Socios.Find(id)
+                ?? throw new InvalidOperationException(
+                    "El socio no existe");
+
+            socio.Activo = activo;
+
+            db.SaveChanges();
+        }
+
+        // VALIDAR DATOS
+
+        private static void Validar(Socio socio)
+        {
+            if (string.IsNullOrWhiteSpace(socio.Nombre))
+            {
+                throw new ArgumentException(
+                    "El nombre es obligatorio");
+            }
+
+            if (socio.Nombre.Length > 120)
+            {
+                throw new ArgumentException(
+                    "El nombre es demasiado largo");
+            }
+
+            if (string.IsNullOrWhiteSpace(socio.Correo) ||
+                socio.Correo.Length > 254 ||
+                !new EmailAddressAttribute()
+                    .IsValid(socio.Correo.Trim()))
+            {
+                throw new ArgumentException(
+                    "Introduce un correo electrónico válido");
+            }
         }
 
     }

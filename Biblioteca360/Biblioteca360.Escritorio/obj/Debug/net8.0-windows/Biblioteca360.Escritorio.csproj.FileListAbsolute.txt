@@ -201,6 +201,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escr
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.AssemblyInfoInputs.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.AssemblyInfo.cs
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.csproj.CoreCompileInputs.cache
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.sourcelink.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Bibliote.756FE0BA.Up2Date
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\Biblioteca360.Escritorio.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Escritorio\obj\Debug\net8.0-windows\refint\Biblioteca360.Escritorio.dll

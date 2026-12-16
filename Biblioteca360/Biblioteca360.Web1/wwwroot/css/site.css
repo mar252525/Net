@@ -1,0 +1,74 @@
+/* Fondo general */
+
+body {
+    background-color: #F1F4F9;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Catálogo */
+
+.biblioteca-catalogo {
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+/* Cabecera azul */
+
+.biblioteca-encabezado {
+    background-color: #293B78;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+    .biblioteca-encabezado h1 {
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+    .biblioteca-encabezado p {
+        color: #DCE5FF;
+        margin-bottom: 0;
+    }
+
+/* Panel blanco */
+
+.biblioteca-panel {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Cabecera de la tabla */
+
+.biblioteca-tabla thead th {
+    background-color: #293B78;
+    color: white;
+    padding: 14px;
+}
+
+.biblioteca-tabla tbody td {
+    padding: 14px;
+    vertical-align: middle;
+}
+
+/* Botón verde */
+
+.btn-biblioteca {
+    background-color: #23754A;
+    color: white;
+    font-weight: 600;
+}
+
+    .btn-biblioteca:hover {
+        background-color: #195C3A;
+        color: white;
+    }
+
+/* Menú principal */
+
+.biblioteca-nav {
+    background-color: #293B78;
+}

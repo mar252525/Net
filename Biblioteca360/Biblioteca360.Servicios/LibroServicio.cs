@@ -4,20 +4,21 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Biblioteca360.Servicios
 {
     public class LibroServicio
     {
-        // Inicializar la base de datos
+        // INICIALIZAR BASE DE DATOS
+        // Para la aplicación de escritorio y consola
+
         public void Inicializar()
         {
             InicializadorDatos.Inicializar();
         }
 
-        // Obtener todos los libros
+        // OBTENER TODOS LOS LIBROS
+
         public List<Libro> ObtenerTodos()
         {
             using var db = new BibliotecaContext();
@@ -27,28 +28,46 @@ namespace Biblioteca360.Servicios
                 .ToList();
         }
 
-        // Buscar por título o autor
-        public List<Libro> Buscar(string texto)
+        // OBTENER UN LIBRO POR ID
+
+        public Libro? Obtener(int id)
         {
-            // Si el buscador está vacío, mostrar todos los libros
-            if (string.IsNullOrWhiteSpace(texto))
-            {
-                return ObtenerTodos();
-            }
-
-            // Eliminar espacios y convertir a minúsculas
-            texto = texto.Trim().ToLowerInvariant();
-
             using var db = new BibliotecaContext();
 
             return db.Libros.AsNoTracking()
-                .Where(l => l.Titulo.ToLower().Contains(texto)
-                         || l.Autor.ToLower().Contains(texto))
-                .OrderBy(l => l.Titulo)
+                .SingleOrDefault(l => l.Id == id);
+        }
+
+        // BUSCAR POR TÍTULO O AUTOR
+
+        public List<Libro> Buscar(string? texto)
+        {
+            var libros = ObtenerTodos();
+
+            // Si el buscador está vacío, devolver todos
+
+            if (string.IsNullOrWhiteSpace(texto))
+            {
+                return libros;
+            }
+
+            // Eliminar espacios
+
+            texto = texto.Trim();
+
+            // Buscar sin distinguir mayúsculas y minúsculas
+
+            return libros.Where(l =>
+                l.Titulo.Contains(
+                    texto, StringComparison.OrdinalIgnoreCase)
+                ||
+                l.Autor.Contains(
+                    texto, StringComparison.OrdinalIgnoreCase))
                 .ToList();
         }
 
-        // Obtener libros disponibles
+        // OBTENER LIBROS DISPONIBLES
+
         public List<Libro> ObtenerDisponibles()
         {
             using var db = new BibliotecaContext();
@@ -61,18 +80,24 @@ namespace Biblioteca360.Servicios
                 .ToList();
         }
 
-        // Agregar un libro
+        // AGREGAR UN LIBRO
+
         public void Agregar(Libro libro)
         {
             Validar(libro);
 
             using var db = new BibliotecaContext();
 
+            libro.Titulo = libro.Titulo.Trim();
+            libro.Autor = libro.Autor.Trim();
+
             db.Libros.Add(libro);
+
             db.SaveChanges();
         }
 
-        // Actualizar un libro
+        // ACTUALIZAR UN LIBRO
+
         public void Actualizar(Libro libro)
         {
             Validar(libro);
@@ -91,10 +116,13 @@ namespace Biblioteca360.Servicios
             db.SaveChanges();
         }
 
-        // Eliminar un libro
+        // ELIMINAR UN LIBRO
+
         public void Eliminar(int id)
         {
             using var db = new BibliotecaContext();
+
+            // Comprobar si tiene historial de préstamos
 
             if (db.Prestamos.Any(p => p.LibroId == id))
             {
@@ -102,15 +130,19 @@ namespace Biblioteca360.Servicios
                     "El libro tiene historial");
             }
 
+            // Buscar el libro
+
             var libro = db.Libros.Find(id)
                 ?? throw new InvalidOperationException(
                     "El libro no existe");
 
             db.Libros.Remove(libro);
+
             db.SaveChanges();
         }
 
-        // Validar los datos del libro
+        // VALIDAR LOS DATOS DEL LIBRO
+
         private static void Validar(Libro libro)
         {
             if (string.IsNullOrWhiteSpace(libro.Titulo) ||

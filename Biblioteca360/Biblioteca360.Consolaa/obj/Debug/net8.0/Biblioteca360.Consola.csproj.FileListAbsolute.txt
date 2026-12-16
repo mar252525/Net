@@ -174,6 +174,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Cons
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\Biblioteca360.Consola.AssemblyInfoInputs.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\Biblioteca360.Consola.AssemblyInfo.cs
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\Biblioteca360.Consola.csproj.CoreCompileInputs.cache
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\Biblioteca360.Consola.sourcelink.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\Bibliote.912C3861.Up2Date
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\Biblioteca360.Consola.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Consolaa\obj\Debug\net8.0\refint\Biblioteca360.Consola.dll

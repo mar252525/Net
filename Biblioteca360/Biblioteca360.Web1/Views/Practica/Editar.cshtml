@@ -1,0 +1,98 @@
+﻿@model Biblioteca360.Web1.Models.LibroAltaViewModel
+
+@{
+    ViewData["Title"] = "Editar libro";
+    var id = ViewData["Id"];
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+        <h1>Editar libro</h1>
+        <p>Actualiza los datos del libro seleccionado</p>
+    </div>
+
+    <div class="biblioteca-panel">
+
+        <form asp-controller="Practica"
+              asp-action="Editar"
+              asp-route-id="@id"
+              method="post">
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger">
+            </div>
+
+            <div class="mb-3">
+
+                <label asp-for="Titulo"
+                       class="form-label"></label>
+
+                <input asp-for="Titulo"
+                       class="form-control" />
+
+                <span asp-validation-for="Titulo"
+                      class="text-danger"></span>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label asp-for="Autor"
+                       class="form-label"></label>
+
+                <input asp-for="Autor"
+                       class="form-control" />
+
+                <span asp-validation-for="Autor"
+                      class="text-danger"></span>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label asp-for="Genero"
+                       class="form-label"></label>
+
+                <input asp-for="Genero"
+                       class="form-control" />
+
+                <span asp-validation-for="Genero"
+                      class="text-danger"></span>
+
+            </div>
+
+            <div class="mb-3">
+
+                <label asp-for="Año"
+                       class="form-label"></label>
+
+                <input asp-for="Año"
+                       type="number"
+                       class="form-control" />
+
+                <span asp-validation-for="Año"
+                      class="text-danger"></span>
+
+            </div>
+
+            <button type="submit"
+                    class="btn btn-biblioteca">
+                Actualizar libro
+            </button>
+
+            <a asp-controller="Practica"
+               asp-action="Index"
+               class="btn btn-secondary">
+                Cancelar
+            </a>
+
+        </form>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

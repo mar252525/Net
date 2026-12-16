@@ -1,0 +1,162 @@
+﻿@using Biblioteca360.Servicios
+@using System.Globalization
+
+@model IEnumerable<Biblioteca360.Core.Socio>
+
+@{
+    ViewData["Title"] = "Gestión de socios";
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+        <h1>Gestión de socios</h1>
+        <p>Administración de socios de la biblioteca</p>
+    </div>
+
+    <div class="biblioteca-panel">
+
+        <!-- MENSAJES -->
+        @if (TempData["Aviso"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["Aviso"]
+            </div>
+        }
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">
+                @TempData["Error"]
+            </div>
+        }
+
+        <!-- BOTÓN NUEVO SOCIO -->
+
+        <div class="mb-4">
+
+            <a asp-controller="Socios"
+               asp-action="Crear"
+               class="btn btn-biblioteca">
+                + Add
+            </a>
+
+        </div>
+
+        <!-- TABLA DE SOCIOS -->
+
+        <div class="table-responsive">
+
+            <table class="table table-striped
+                          table-hover biblioteca-tabla">
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Tipo</th>
+                        <th>Multa diaria</th>
+                        <th>Estado</th>
+                        <th>Operaciones</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var socio in Model)
+                    {
+                        <tr>
+
+                            <td>@socio.Id</td>
+
+                            <td>@socio.Nombre</td>
+
+                            <td>@socio.Correo</td>
+
+                            <td>
+                                @SocioServicio.TipoDe(socio)
+                            </td>
+
+                            <td>
+                                @(socio.CalcularMulta(1)
+                                                            .ToString("F2",
+                                                            CultureInfo.GetCultureInfo("es-ES"))) €
+                        </td>
+
+                            <td>
+
+                            @if (socio.Activo)
+                                {
+                                    <span class="badge bg-success">
+                                        Activo
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">
+                                        Inactivo
+                                    </span>
+                                }
+
+                            </td>
+
+                            <td>
+
+                                <a asp-controller="Socios"
+                                   asp-action="Editar"
+                                   asp-route-id="@socio.Id"
+                                   class="btn btn-primary btn-sm">
+                                    Editar
+                                </a>
+
+                                <form asp-controller="Socios"
+                                      asp-action="CambiarEstado"
+                                      asp-route-id="@socio.Id"
+                                      method="post"
+                                      class="d-inline">
+
+                                    <input type="hidden"
+                                           name="activo"
+                                           value="@(socio.Activo
+                                                                                          ? "false"
+                                                                                          : "true")" />
+
+                                @if (socio.Activo)
+                                    {
+                                        <button type="submit"
+                                                class="btn btn-danger btn-sm">
+                                            Desactivar
+                                        </button>
+                                    }
+                                    else
+                                    {
+                                        <button type="submit"
+                                                class="btn btn-success btn-sm">
+                                            Activar
+                                        </button>
+                                    }
+
+                                </form>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="alert alert-info">
+                No hay socios registrados.
+            </div>
+        }
+
+    </div>
+
+</div>

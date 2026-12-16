@@ -1,0 +1,145 @@
+﻿@model IEnumerable<Biblioteca360.Core.Prestamo>
+
+@{
+    ViewData["Title"] = "Préstamos";
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+        <h1>Gestión de préstamos</h1>
+        <p>Préstamos activos y devoluciones de libros</p>
+    </div>
+
+    @if (TempData["Aviso"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["Aviso"]
+        </div>
+    }
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["Error"]
+        </div>
+    }
+
+    <div class="biblioteca-panel">
+
+        <div class="d-flex justify-content-between
+                    align-items-center mb-4">
+
+            <h4>Préstamos activos</h4>
+
+            <a asp-controller="Prestamos"
+               asp-action="Crear"
+               class="btn btn-biblioteca">
+
+                + Add
+
+            </a>
+
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table table-striped
+                          align-middle biblioteca-tabla">
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Libro</th>
+                        <th>Socio</th>
+                        <th>Fecha préstamo</th>
+                        <th>Vencimiento</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var prestamo in Model)
+                    {
+                        bool vencido =
+                        prestamo.FechaVencimiento.Date
+                        < DateTime.Today;
+
+                        <tr>
+
+                            <td>@prestamo.Id</td>
+
+                            <td>@prestamo.Libro.Titulo</td>
+
+                            <td>@prestamo.Socio.Nombre</td>
+
+                            <td>
+                                @prestamo.FechaPrestamo.ToString("dd/MM/yyyy")
+                            </td>
+
+                            <td>
+                                @prestamo.FechaVencimiento.ToString("dd/MM/yyyy")
+                            </td>
+
+                            <td>
+
+                                @if (vencido)
+                                {
+                                    <span class="badge bg-danger">
+                                        Vencido
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success">
+                                        En plazo
+                                    </span>
+                                }
+
+                            </td>
+
+                            <td>
+
+                                <form asp-controller="Prestamos"
+                                      asp-action="Devolver"
+                                      asp-route-id="@prestamo.Id"
+                                      method="post"
+                                      onsubmit="return confirm('¿Deseas registrar la devolución?');">
+
+                                    <button type="submit"
+                                            class="btn btn-primary btn-sm">
+
+                                        Devolver
+
+                                    </button>
+
+                                </form>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                    @if (!Model.Any())
+                    {
+                        <tr>
+                            <td colspan="7"
+                                class="text-center text-muted">
+
+                                No existen préstamos activos.
+
+                            </td>
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>

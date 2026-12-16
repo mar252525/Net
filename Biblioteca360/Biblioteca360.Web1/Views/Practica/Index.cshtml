@@ -1,0 +1,141 @@
+﻿@model IEnumerable<Biblioteca360.Core.Libro>
+
+@{
+    ViewData["Title"] = "Catálogo de libros";
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+        <h1>Catálogo de libros</h1>
+        <p>Consulta los libros de nuestra biblioteca</p>
+    </div>
+
+    <div class="biblioteca-panel">
+
+        <div class="mb-4">
+
+            <a asp-controller="Practica"
+               asp-action="Crear"
+               class="btn btn-biblioteca">
+                + Add
+            </a>
+
+            @if (TempData["Aviso"] != null)
+            {
+                <div class="alert alert-success">
+                    @TempData["Aviso"]
+                </div>
+            }
+
+        </div>
+
+        <!-- Formulario de búsqueda -->
+
+        <form asp-controller="Practica"
+              asp-action="Index"
+              method="get"
+              class="row g-3 mb-4">
+
+            <div class="col-md-8">
+
+                <label class="form-label">
+                    Buscar por título o autor
+                </label>
+
+                <input type="text"
+                       name="texto"
+                       value="@ViewData["Texto"]"
+                       class="form-control"
+                       placeholder="Introduce el título o autor" />
+
+            </div>
+
+            <div class="col-md-4 d-flex align-items-end gap-2">
+
+                <button type="submit"
+                        class="btn btn-biblioteca">
+                    Buscar
+                </button>
+
+                <a asp-controller="Practica"
+                   asp-action="Index"
+                   class="btn btn-secondary">
+                    Ver todos
+                </a>
+
+            </div>
+
+        </form>
+
+        <p class="text-muted">
+            @Model.Count() libros encontrados
+        </p>
+
+        <!-- Tabla de libros -->
+
+        <div class="table-responsive">
+
+            <table class="table table-striped
+                          table-hover biblioteca-tabla">
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Género</th>
+                        <th>Año</th>
+                        <th>Operaciones</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    @foreach (var libro in Model)
+                    {
+                        <tr>
+
+                            <td>@libro.Id</td>
+                            <td>@libro.Titulo</td>
+                            <td>@libro.Autor</td>
+                            <td>@libro.Genero</td>
+                            <td>@libro.Anio</td>
+
+                            <td>
+
+                                <a asp-controller="Practica"
+                                   asp-action="Editar"
+                                   asp-route-id="@libro.Id"
+                                   class="btn btn-primary btn-sm">
+                                    Editar
+                                </a>
+
+                                <a asp-controller="Practica"
+                                   asp-action="Eliminar"
+                                   asp-route-id="@libro.Id"
+                                   class="btn btn-danger btn-sm">
+                                    Eliminar
+                                </a>
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="alert alert-warning">
+                No se encontraron libros.
+            </div>
+        }
+
+    </div>
+
+</div>

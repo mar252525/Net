@@ -29,6 +29,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.AssemblyInfoInputs.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.AssemblyInfo.cs
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.csproj.CoreCompileInputs.cache
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.sourcelink.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\refint\Biblioteca360.Core.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Core\obj\Debug\net8.0\Biblioteca360.Core.pdb

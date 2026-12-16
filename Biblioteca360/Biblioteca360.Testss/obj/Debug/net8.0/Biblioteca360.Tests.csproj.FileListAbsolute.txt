@@ -281,6 +281,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Test
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\Biblioteca360.Tests.AssemblyInfoInputs.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\Biblioteca360.Tests.AssemblyInfo.cs
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\Biblioteca360.Tests.csproj.CoreCompileInputs.cache
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\Biblioteca360.Tests.sourcelink.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\Bibliote.94B0B980.Up2Date
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\Biblioteca360.Tests.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Testss\obj\Debug\net8.0\refint\Biblioteca360.Tests.dll

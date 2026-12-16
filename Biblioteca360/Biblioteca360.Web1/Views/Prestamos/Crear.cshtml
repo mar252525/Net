@@ -1,0 +1,160 @@
+﻿@model Biblioteca360.Web1.Models.PrestamoFormularioViewModel
+
+@{
+    ViewData["Title"] = "Nuevo préstamo";
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+
+        <h1>Nuevo préstamo</h1>
+
+        <p>Registrar la entrega de un libro a un socio</p>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col-md-7">
+
+            <div class="biblioteca-panel">
+
+                <h4 class="mb-4">
+                    Datos del préstamo
+                </h4>
+
+                <form asp-controller="Prestamos"
+                      asp-action="Crear"
+                      method="post">
+
+                    <div asp-validation-summary="ModelOnly"
+                         class="text-danger">
+                    </div>
+
+                    <!-- SELECCIONAR SOCIO -->
+
+                    <div class="mb-3">
+
+                        <label asp-for="SocioId"
+                               class="form-label fw-bold">
+                        </label>
+
+                        <select asp-for="SocioId"
+                                asp-items="ViewBag.Socios"
+                                class="form-select">
+
+                            <option value="">
+                                Selecciona un socio
+                            </option>
+
+                        </select>
+
+                        <span asp-validation-for="SocioId"
+                              class="text-danger">
+                        </span>
+
+                    </div>
+
+                    <!-- SELECCIONAR LIBRO -->
+
+                    <div class="mb-3">
+
+                        <label asp-for="LibroId"
+                               class="form-label fw-bold">
+                        </label>
+
+                        <select asp-for="LibroId"
+                                asp-items="ViewBag.Libros"
+                                class="form-select">
+
+                            <option value="">
+                                Selecciona un libro
+                            </option>
+
+                        </select>
+
+                        <span asp-validation-for="LibroId"
+                              class="text-danger">
+                        </span>
+
+                    </div>
+
+                    <div class="alert alert-info">
+
+                        El plazo del préstamo es de
+                        @Biblioteca360.Core.ReglasPrestamo.DiasPrestamo días.
+
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-biblioteca">
+
+                        Registrar préstamo
+
+                    </button>
+
+                    <a asp-action="Index"
+                       class="btn btn-secondary">
+
+                        Cancelar
+
+                    </a>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <!-- INFORMACIÓN DE LAS MULTAS -->
+
+        <div class="col-md-5">
+
+            <div class="biblioteca-panel">
+
+                <h4>Normas de préstamos</h4>
+
+                <hr />
+
+                <p>
+                    Máximo de préstamos por socio:
+                    <strong>
+                        @Biblioteca360.Core.ReglasPrestamo.MaximoPrestamos
+                    </strong>
+                </p>
+
+                <p>
+                    Duración:
+                    <strong>
+                        @Biblioteca360.Core.ReglasPrestamo.DiasPrestamo días
+                    </strong>
+                </p>
+
+                <h5 class="mt-4">
+                    Tarifas por retraso
+                </h5>
+
+                <ul class="list-group">
+
+                    <li class="list-group-item">
+                        Socio general: 0,50 €/día
+                    </li>
+
+                    <li class="list-group-item">
+                        Socio adulto: 0,50 €/día
+                    </li>
+
+                    <li class="list-group-item">
+                        Socio infantil: 0,25 €/día
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

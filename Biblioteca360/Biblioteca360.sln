@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Biblioteca360.Tests", "Bibl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Biblioteca360.Web", "Biblioteca360.Webb\Biblioteca360.Web.csproj", "{C360F583-68DB-4C13-BBF2-36255597B52B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Biblioteca360.Web1", "Biblioteca360.Web1\Biblioteca360.Web1.csproj", "{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -51,6 +53,10 @@ Global
 		{C360F583-68DB-4C13-BBF2-36255597B52B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C360F583-68DB-4C13-BBF2-36255597B52B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C360F583-68DB-4C13-BBF2-36255597B52B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

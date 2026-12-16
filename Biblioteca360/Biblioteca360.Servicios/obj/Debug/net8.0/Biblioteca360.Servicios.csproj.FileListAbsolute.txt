@@ -46,6 +46,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Serv
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\Biblioteca360.Servicios.AssemblyInfoInputs.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\Biblioteca360.Servicios.AssemblyInfo.cs
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\Biblioteca360.Servicios.csproj.CoreCompileInputs.cache
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\Biblioteca360.Servicios.sourcelink.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\Bibliote.CDB7A581.Up2Date
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\Biblioteca360.Servicios.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Servicios\obj\Debug\net8.0\refint\Biblioteca360.Servicios.dll

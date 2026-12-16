@@ -264,6 +264,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\Biblioteca360.Web.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\Biblioteca360.Web.RazorAssemblyInfo.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\Biblioteca360.Web.RazorAssemblyInfo.cs
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\Biblioteca360.Web.sourcelink.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Webb\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
