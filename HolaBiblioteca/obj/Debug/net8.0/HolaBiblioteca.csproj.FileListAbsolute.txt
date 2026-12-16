@@ -1,0 +1,14 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\bin\Debug\net8.0\HolaBiblioteca.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\bin\Debug\net8.0\HolaBiblioteca.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\bin\Debug\net8.0\HolaBiblioteca.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\bin\Debug\net8.0\HolaBiblioteca.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\bin\Debug\net8.0\HolaBiblioteca.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\refint\HolaBiblioteca.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\HolaBiblioteca.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\HolaBiblioteca\obj\Debug\net8.0\ref\HolaBiblioteca.dll

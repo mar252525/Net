@@ -1,0 +1,15 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\bin\Debug\net8.0\MenuBibliotecaV2.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\bin\Debug\net8.0\MenuBibliotecaV2.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\bin\Debug\net8.0\MenuBibliotecaV2.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\bin\Debug\net8.0\MenuBibliotecaV2.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\bin\Debug\net8.0\MenuBibliotecaV2.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.sourcelink.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\refint\MenuBibliotecaV2.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\MenuBibliotecaV2.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MenuBibliotecaV2\obj\Debug\net8.0\ref\MenuBibliotecaV2.dll

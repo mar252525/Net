@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E65B23FB-4E37-47EF-9852-F3ABCF250EDD}|Biblioteca360.Escritorio\\Biblioteca360.Escritorio.csproj|c:\\users\\maris\\desktop\\curso\\03. nascor.net\\net\\biblioteca360\\biblioteca360.escritorio\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E65B23FB-4E37-47EF-9852-F3ABCF250EDD}|Biblioteca360.Escritorio\\Biblioteca360.Escritorio.csproj|solutionrelative:biblioteca360.escritorio\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{662EF604-8561-43D9-B920-B22A808CF3FD}|Biblioteca360.Servicios\\Biblioteca360.Servicios.csproj|c:\\users\\maris\\desktop\\curso\\03. nascor.net\\net\\biblioteca360\\biblioteca360.servicios\\libroservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{662EF604-8561-43D9-B920-B22A808CF3FD}|Biblioteca360.Servicios\\Biblioteca360.Servicios.csproj|solutionrelative:biblioteca360.servicios\\libroservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Escritorio\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Biblioteca360.Escritorio\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Escritorio\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Biblioteca360.Escritorio\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAqwD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:17:51.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibroServicio.cs",
+              "DocumentMoniker": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Servicios\\LibroServicio.cs",
+              "RelativeDocumentMoniker": "Biblioteca360.Servicios\\LibroServicio.cs",
+              "ToolTip": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Servicios\\LibroServicio.cs",
+              "RelativeToolTip": "Biblioteca360.Servicios\\LibroServicio.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAlwFgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T12:17:15.981Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

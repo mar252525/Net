@@ -1,0 +1,148 @@
+﻿<Window x:Class="Biblioteca360.Escritorio.SociosWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Biblioteca360 - Gestión de socios"
+        Height="600"
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F1F4F9"
+        FontFamily="Segoe UI">
+
+    <Grid Margin="24">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- CABECERA -->
+
+        <Border Background="#293B78"
+                CornerRadius="12"
+                Padding="22"
+                Margin="0,0,0,20">
+
+            <StackPanel>
+                <TextBlock Text="Biblioteca360"
+                           FontSize="30"
+                           FontWeight="Bold"
+                           Foreground="White"/>
+
+                <TextBlock Text="Gestión de socios"
+                           FontSize="16"
+                           Foreground="#DCE5FF"/>
+            </StackPanel>
+
+        </Border>
+
+        <Grid Grid.Row="1">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- LISTADO DE SOCIOS -->
+
+            <Border Grid.Column="0"
+                    Background="White"
+                    CornerRadius="12"
+                    Padding="20">
+
+                <DockPanel>
+
+                    <TextBlock DockPanel.Dock="Top"
+                               Text="Socios registrados"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Margin="0,0,0,20"/>
+
+                    <DataGrid x:Name="GridSocios"
+                              AutoGenerateColumns="False"
+                              IsReadOnly="True"
+                              CanUserAddRows="False"
+                              RowHeight="40"
+                              AlternatingRowBackground="#F1F4FA">
+
+                        <DataGrid.Columns>
+
+                            <DataGridTextColumn Header="ID"
+                                Binding="{Binding Id}"
+                                Width="40"/>
+
+                            <DataGridTextColumn Header="Nombre"
+                                Binding="{Binding Nombre}"
+                                Width="*"/>
+
+                            <DataGridTextColumn Header="Tipo"
+                                Binding="{Binding Tipo}"
+                                Width="90"/>
+
+                            <DataGridTextColumn Header="Multa diaria"
+                                Binding="{Binding Tarifa}"
+                                Width="100"/>
+
+                        </DataGrid.Columns>
+
+                    </DataGrid>
+
+                </DockPanel>
+
+            </Border>
+
+            <!-- FORMULARIO DE REGISTRO -->
+
+            <Border Grid.Column="2"
+                    Background="White"
+                    CornerRadius="12"
+                    Padding="22">
+
+                <StackPanel>
+
+                    <TextBlock Text="Nuevo socio"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Margin="0,0,0,24"/>
+
+                    <TextBlock Text="Nombre"/>
+
+                    <TextBox x:Name="TxtNombre"
+                             Height="36"
+                             Margin="0,6,0,18"/>
+
+                    <TextBlock Text="Correo electrónico"/>
+
+                    <TextBox x:Name="TxtCorreo"
+                             Height="36"
+                             Margin="0,6,0,18"/>
+
+                    <TextBlock Text="Tipo de socio"/>
+
+                    <ComboBox x:Name="CmbTipo"
+                              Height="36"
+                              SelectedIndex="0"
+                              Margin="0,6,0,20">
+
+                        <ComboBoxItem Content="General"/>
+                        <ComboBoxItem Content="Adulto"/>
+                        <ComboBoxItem Content="Infantil"/>
+
+                    </ComboBox>
+
+                    <Button Content="Registrar socio"
+                            Height="42"
+                            Background="#23754A"
+                            Foreground="White"
+                            FontWeight="SemiBold"
+                            Click="Registrar_Click"/>
+
+                </StackPanel>
+
+            </Border>
+
+        </Grid>
+
+    </Grid>
+
+</Window>

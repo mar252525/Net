@@ -1,0 +1,14 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\bin\Debug\net8.0\CalculadoraIVA.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\bin\Debug\net8.0\CalculadoraIVA.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\bin\Debug\net8.0\CalculadoraIVA.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\bin\Debug\net8.0\CalculadoraIVA.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\bin\Debug\net8.0\CalculadoraIVA.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\refint\CalculadoraIVA.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\CalculadoraIVA.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CalculadoraIVA\obj\Debug\net8.0\ref\CalculadoraIVA.dll

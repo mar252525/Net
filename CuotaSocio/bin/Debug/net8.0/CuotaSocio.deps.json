@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CuotaSocio/1.0.0": {
+        "runtime": {
+          "CuotaSocio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CuotaSocio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

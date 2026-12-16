@@ -1,0 +1,14 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\bin\Debug\net8.0\MultaRetraso.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\bin\Debug\net8.0\MultaRetraso.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\bin\Debug\net8.0\MultaRetraso.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\bin\Debug\net8.0\MultaRetraso.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\bin\Debug\net8.0\MultaRetraso.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\refint\MultaRetraso.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\MultaRetraso.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\MultaRetraso\obj\Debug\net8.0\ref\MultaRetraso.dll

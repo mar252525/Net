@@ -1,0 +1,15 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\bin\Debug\net8.0\AdivinaElAnio.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\bin\Debug\net8.0\AdivinaElAnio.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\bin\Debug\net8.0\AdivinaElAnio.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\bin\Debug\net8.0\AdivinaElAnio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\bin\Debug\net8.0\AdivinaElAnio.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.sourcelink.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\refint\AdivinaElAnio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\AdivinaElAnio.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\AdivinaElAnio\obj\Debug\net8.0\ref\AdivinaElAnio.dll

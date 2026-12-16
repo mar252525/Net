@@ -1,0 +1,387 @@
+﻿<Window x:Class="Biblioteca360.Escritorio.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Biblioteca360 - Gestión bibliotecaria"
+        Height="700" Width="1200"
+        MinHeight="620" MinWidth="1050"
+        WindowStartupLocation="CenterScreen"
+        FontFamily="Segoe UI"
+        Background="#F1F4F9">
+
+    <Window.Resources>
+
+        <!-- COLORES CORPORATIVOS -->
+
+        <SolidColorBrush x:Key="AzulOscuro" Color="#293B78"/>
+        <SolidColorBrush x:Key="Azul" Color="#3F51B5"/>
+        <SolidColorBrush x:Key="Verde" Color="#23754A"/>
+        <SolidColorBrush x:Key="Rojo" Color="#BA3941"/>
+        <SolidColorBrush x:Key="Texto" Color="#24334C"/>
+        <SolidColorBrush x:Key="Borde" Color="#DCE2EC"/>
+
+        <!-- ESTILO DE TEXTOS -->
+
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground"
+                    Value="{StaticResource Texto}"/>
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+
+        <!-- ESTILO DE CAMPOS -->
+
+        <Style TargetType="TextBox">
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="10,6"/>
+            <Setter Property="Margin" Value="0,6,0,18"/>
+            <Setter Property="Background" Value="#F8FAFC"/>
+            <Setter Property="BorderBrush" Value="#CBD5E1"/>
+            <Setter Property="VerticalContentAlignment"
+                    Value="Center"/>
+        </Style>
+
+        <!-- ESTILO GENERAL DE BOTONES -->
+
+        <Style TargetType="Button">
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background"
+                    Value="{StaticResource Azul}"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Padding" Value="12,6"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+
+                        <Border x:Name="FondoBoton"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="7"
+                                Padding="{TemplateBinding Padding}">
+
+                            <ContentPresenter
+                                HorizontalAlignment="Center"
+                                VerticalAlignment="Center"/>
+
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+
+                            <Trigger Property="IsMouseOver"
+                                     Value="True">
+                                <Setter TargetName="FondoBoton"
+                                        Property="Opacity"
+                                        Value="0.85"/>
+                            </Trigger>
+
+                            <Trigger Property="IsPressed"
+                                     Value="True">
+                                <Setter TargetName="FondoBoton"
+                                        Property="Opacity"
+                                        Value="0.65"/>
+                            </Trigger>
+
+                            <Trigger Property="IsEnabled"
+                                     Value="False">
+                                <Setter TargetName="FondoBoton"
+                                        Property="Opacity"
+                                        Value="0.40"/>
+                            </Trigger>
+
+                        </ControlTemplate.Triggers>
+
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- CABECERA DE LA TABLA -->
+
+        <Style TargetType="DataGridColumnHeader">
+            <Setter Property="Background"
+                    Value="{StaticResource AzulOscuro}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="Height" Value="42"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid Margin="24">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- CABECERA CORPORATIVA -->
+
+        <Border Grid.Row="0"
+                Background="{StaticResource AzulOscuro}"
+                CornerRadius="12"
+                Padding="24"
+                Margin="0,0,0,16">
+
+            <StackPanel>
+
+                <TextBlock Text="Biblioteca360"
+                           Foreground="White"
+                           FontSize="32"
+                           FontWeight="Bold"/>
+
+                <TextBlock
+                    Text="Sistema de gestión bibliotecaria"
+                    Foreground="#DCE5FF"
+                    FontSize="15"
+                    Margin="0,5,0,0"/>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- MENÚ DE NAVEGACIÓN -->
+
+        <Border Grid.Row="1"
+                Background="White"
+                CornerRadius="10"
+                Padding="12"
+                Margin="0,0,0,16"
+                BorderBrush="{StaticResource Borde}"
+                BorderThickness="1">
+
+            <StackPanel Orientation="Horizontal">
+
+                <Button Content="Gestión de libros"
+                        Width="170"
+                        Background="{StaticResource AzulOscuro}"
+                        Margin="0,0,12,0"
+                        Click="Todos_Click"/>
+
+                <Button Content="Gestión de socios"
+                        Width="170"
+                        Background="{StaticResource Azul}"
+                        Margin="0,0,12,0"
+                        Click="Socios_Click"/>
+
+                <Button Content="Gestión de préstamos"
+                        Width="190"
+                        Background="{StaticResource Azul}"
+                        Click="Prestamos_Click"/>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- ZONA PRINCIPAL -->
+
+        <Grid Grid.Row="2">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="20"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- PANEL IZQUIERDO: CATÁLOGO -->
+
+            <Border Grid.Column="0"
+                    Background="White"
+                    CornerRadius="12"
+                    BorderBrush="{StaticResource Borde}"
+                    BorderThickness="1"
+                    Padding="20">
+
+                <Grid>
+
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0"
+                               Text="Catálogo de libros"
+                               FontSize="23"
+                               FontWeight="Bold"
+                               Margin="0,0,0,18"/>
+
+                    <!-- BUSCADOR -->
+
+                    <Grid Grid.Row="1"
+                          Margin="0,0,0,16">
+
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="90"/>
+                            <ColumnDefinition Width="100"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBox x:Name="TxtBuscar"
+                                 Grid.Column="0"
+                                 Margin="0,0,10,0"
+                                 ToolTip="Buscar por título o autor"/>
+
+                        <Button Grid.Column="1"
+                                Content="Buscar"
+                                Margin="0,0,8,0"
+                                IsDefault="True"
+                                Click="Buscar_Click"/>
+
+                        <Button Grid.Column="2"
+                                Content="Ver todos"
+                                Background="#E8EDF7"
+                                Foreground="#293B78"
+                                Click="Todos_Click"/>
+
+                    </Grid>
+
+                    <!-- TABLA DE LIBROS -->
+
+                    <DataGrid Grid.Row="2"
+                              x:Name="GridLibros"
+                              AutoGenerateColumns="False"
+                              IsReadOnly="True"
+                              SelectionMode="Single"
+                              SelectionChanged="Seleccion_Click"
+                              CanUserAddRows="False"
+                              HeadersVisibility="Column"
+                              GridLinesVisibility="Horizontal"
+                              HorizontalGridLinesBrush="#E5EAF2"
+                              RowHeight="42"
+                              RowBackground="White"
+                              AlternatingRowBackground="#F1F4FA"
+                              Background="White"
+                              BorderThickness="0"
+                              FontSize="13">
+
+                        <DataGrid.Columns>
+
+                            <DataGridTextColumn
+                                Header="ID"
+                                Binding="{Binding Id}"
+                                Width="45"/>
+
+                            <DataGridTextColumn
+                                Header="Título"
+                                Binding="{Binding Titulo}"
+                                Width="1.5*"/>
+
+                            <DataGridTextColumn
+                                Header="Autor"
+                                Binding="{Binding Autor}"
+                                Width="1.5*"/>
+
+                            <DataGridTextColumn
+                                Header="Género"
+                                Binding="{Binding Genero}"
+                                Width="*"/>
+
+                            <DataGridTextColumn
+                                Header="Año"
+                                Binding="{Binding Anio}"
+                                Width="65"/>
+
+                        </DataGrid.Columns>
+
+                    </DataGrid>
+
+                    <Button Grid.Row="3"
+                            Content="↓  Exportar catálogo JSON"
+                            Margin="0,18,0,0"
+                            Click="Exportar_Click"/>
+
+                </Grid>
+
+            </Border>
+
+            <!-- PANEL DERECHO: FORMULARIO -->
+
+            <Border Grid.Column="2"
+                    Background="White"
+                    CornerRadius="12"
+                    BorderBrush="{StaticResource Borde}"
+                    BorderThickness="1"
+                    Padding="22">
+
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+                    <StackPanel>
+
+                        <TextBlock Text="Ficha del libro"
+                                   FontSize="23"
+                                   FontWeight="Bold"/>
+
+                        <TextBlock
+                            Text="Añadir o modificar información"
+                            Foreground="#64748B"
+                            FontSize="13"
+                            Margin="0,6,0,22"/>
+
+                        <TextBlock Text="Título"
+                                   FontWeight="SemiBold"/>
+
+                        <TextBox x:Name="TxtTitulo"/>
+
+                        <TextBlock Text="Autor"
+                                   FontWeight="SemiBold"/>
+
+                        <TextBox x:Name="TxtAutor"/>
+
+                        <TextBlock Text="Género"
+                                   FontWeight="SemiBold"/>
+
+                        <TextBox x:Name="TxtGenero"/>
+
+                        <TextBlock Text="Año de publicación"
+                                   FontWeight="SemiBold"/>
+
+                        <TextBox x:Name="TxtAnio"/>
+
+                        <Button Content="+  Añadir libro"
+                                Background="{StaticResource Verde}"
+                                Margin="0,5,0,10"
+                                Click="Agregar_Click"/>
+
+                        <Button Content="Actualizar libro"
+                                Background="{StaticResource Azul}"
+                                Margin="0,0,0,10"
+                                Click="Actualizar_Click"/>
+
+                        <Button Content="Eliminar libro"
+                                Background="{StaticResource Rojo}"
+                                Click="Eliminar_Click"/>
+
+                    </StackPanel>
+
+                </ScrollViewer>
+
+            </Border>
+
+        </Grid>
+
+        <!-- PIE DE LA APLICACIÓN -->
+
+        <Grid Grid.Row="3" Margin="4,16,4,0">
+
+            <TextBlock Text="Biblioteca360 | Nascor Formación"
+                       FontSize="12"
+                       Foreground="#64748B"
+                       HorizontalAlignment="Left"/>
+
+            <TextBlock Text=".NET 10 · WPF · SQLite"
+                       FontSize="12"
+                       Foreground="#64748B"
+                       HorizontalAlignment="Right"/>
+
+        </Grid>
+
+    </Grid>
+
+</Window>

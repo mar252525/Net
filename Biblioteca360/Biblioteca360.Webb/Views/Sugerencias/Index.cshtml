@@ -1,0 +1,52 @@
+﻿@model Biblioteca360.Web.Models.Sugerencia
+
+@{
+    ViewData["Title"] = "Sugerencias";
+}
+
+<h1>Enviar sugerencia</h1>
+
+<form asp-action="Index" method="post">
+
+    <div class="mb-3">
+
+        <label asp-for="Nombre"
+               class="form-label">
+        </label>
+
+        <input asp-for="Nombre"
+               class="form-control">
+
+        <span asp-validation-for="Nombre"
+              class="text-danger">
+        </span>
+
+    </div>
+
+    <div class="mb-3">
+
+        <label asp-for="Mensaje"
+               class="form-label">
+        </label>
+
+        <textarea asp-for="Mensaje"
+                  class="form-control"
+                  rows="5">
+        </textarea>
+
+        <span asp-validation-for="Mensaje"
+              class="text-danger">
+        </span>
+
+    </div>
+
+    <button type="submit"
+            class="btn btn-primary">
+        Enviar sugerencia
+    </button>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

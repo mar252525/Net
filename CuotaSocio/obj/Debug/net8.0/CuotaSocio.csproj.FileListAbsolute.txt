@@ -1,0 +1,15 @@
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\bin\Debug\net8.0\CuotaSocio.exe
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\bin\Debug\net8.0\CuotaSocio.deps.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\bin\Debug\net8.0\CuotaSocio.runtimeconfig.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\bin\Debug\net8.0\CuotaSocio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\bin\Debug\net8.0\CuotaSocio.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.AssemblyInfoInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.AssemblyInfo.cs
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.csproj.CoreCompileInputs.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.sourcelink.json
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\refint\CuotaSocio.dll
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.pdb
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\CuotaSocio.genruntimeconfig.cache
+C:\Users\maris\OneDrive\Escritorio\Practica\VisualStudioCode\Net\CuotaSocio\obj\Debug\net8.0\ref\CuotaSocio.dll

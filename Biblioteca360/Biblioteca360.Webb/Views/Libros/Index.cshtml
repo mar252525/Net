@@ -1,0 +1,95 @@
+﻿@model IEnumerable<Biblioteca360.Web.Models.Libro>
+
+@{
+    ViewData["Title"] = "Catálogo";
+}
+
+<h1>Catálogo de libros</h1>
+
+<form method="get"
+      asp-controller="Libros"
+      asp-action="Index"
+      class="row g-2 mb-3">
+
+    <div class="col-md-6">
+
+        <input type="text"
+               name="texto"
+               value="@ViewBag.Texto"
+               class="form-control"
+               placeholder="Buscar título">
+
+    </div>
+
+    <div class="col-md-3">
+
+        <select name="estado"
+                class="form-select">
+
+            <option value=""
+                    selected="@(string.IsNullOrEmpty(
+                                            (string?)ViewBag.Estado))">
+                Todos
+            </option>
+
+            <option value="disponibles"
+                    selected="@(ViewBag.Estado == "disponibles")">
+                Disponibles
+            </option>
+
+            <option value="prestados"
+                    selected="@(ViewBag.Estado == "prestados")">
+                Prestados
+            </option>
+
+        </select>
+
+    </div>
+
+    <div class="col-md-3">
+
+        <button type="submit"
+                class="btn btn-primary">
+            Buscar
+        </button>
+
+        <a asp-action="Index"
+           class="btn btn-secondary">
+            Limpiar
+        </a>
+
+    </div>
+
+</form>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Estado</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var libro in Model)
+        {
+            <tr>
+                <td>
+                    <a asp-action="Detalle"
+                       asp-route-id="@libro.Id">
+
+                        @libro.Titulo
+
+                    </a>
+                </td>
+                <td>@libro.Autor</td>
+                <td>
+                    @(libro.Disponible
+                                    ? "Disponible"
+                                    : "Prestado")
+            </td>
+        </tr>
+                }
+    </tbody>
+</table>
