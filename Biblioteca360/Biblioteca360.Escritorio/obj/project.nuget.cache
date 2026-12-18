@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ZWrkjceTgW0=",
+  "dgSpecHash": "OvGypKLDPUE=",
   "success": true,
-  "projectFilePath": "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\Biblioteca360.Escritorio\\Biblioteca360.Escritorio.csproj",
+  "projectFilePath": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Escritorio\\Biblioteca360.Escritorio.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\maris\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.0\\microsoft.data.sqlite.core.8.0.0.nupkg.sha512",
     "C:\\Users\\maris\\.nuget\\packages\\microsoft.entityframeworkcore\\8.0.0\\microsoft.entityframeworkcore.8.0.0.nupkg.sha512",

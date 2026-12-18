@@ -38,7 +38,7 @@
             <a asp-controller="Socios"
                asp-action="Crear"
                class="btn btn-biblioteca">
-                + Add
+                <i class="bi bi-plus-lg"></i>
             </a>
 
         </div>
@@ -107,7 +107,7 @@
                                    asp-action="Editar"
                                    asp-route-id="@socio.Id"
                                    class="btn btn-primary btn-sm">
-                                    Editar
+                                    <i class="bi bi-pencil-square"></i>
                                 </a>
 
                                 <form asp-controller="Socios"
@@ -126,14 +126,14 @@
                                     {
                                         <button type="submit"
                                                 class="btn btn-danger btn-sm">
-                                            Desactivar
+                                            <i class="bi bi-slash-circle"></i>
                                         </button>
                                     }
                                     else
                                     {
                                         <button type="submit"
                                                 class="btn btn-success btn-sm">
-                                            Activar
+                                            <i class="bi bi-check-lg"></i>
                                         </button>
                                     }
 

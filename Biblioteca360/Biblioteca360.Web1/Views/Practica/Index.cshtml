@@ -18,7 +18,7 @@
             <a asp-controller="Practica"
                asp-action="Crear"
                class="btn btn-biblioteca">
-                + Add
+                <i class="bi bi-plus-lg"></i>
             </a>
 
             @if (TempData["Aviso"] != null)
@@ -61,7 +61,7 @@
                 <a asp-controller="Practica"
                    asp-action="Index"
                    class="btn btn-secondary">
-                    Ver todos
+                    <i class="bi bi-arrow-clockwise"></i>
                 </a>
 
             </div>
@@ -108,14 +108,14 @@
                                    asp-action="Editar"
                                    asp-route-id="@libro.Id"
                                    class="btn btn-primary btn-sm">
-                                    Editar
+                                    <i class="bi bi-pencil-square"></i>
                                 </a>
 
                                 <a asp-controller="Practica"
                                    asp-action="Eliminar"
                                    asp-route-id="@libro.Id"
                                    class="btn btn-danger btn-sm">
-                                    Eliminar
+                                    <i class="bi bi-trash3"></i>
                                 </a>
 
                             </td>
