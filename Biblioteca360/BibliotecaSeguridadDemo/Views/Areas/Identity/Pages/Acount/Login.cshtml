@@ -1,0 +1,125 @@
+﻿@page
+@model BibliotecaSeguridadDemo.Areas.Identity.Pages.Account.LoginModel
+
+@{
+    ViewData["Title"] = "Iniciar sesión";
+}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6 col-lg-5">
+
+            <div class="card shadow border-0">
+
+                <div class="card-header bg-primary
+                            text-white text-center p-4">
+
+                    <h2>Iniciar sesión</h2>
+
+                    <p class="mb-0">
+                        Biblioteca Seguridad Demo
+                    </p>
+
+                </div>
+
+                <div class="card-body p-4">
+
+                    <form method="post"
+                          asp-page="./Login"
+                          asp-route-returnUrl="@Model.ReturnUrl">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger">
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="Input.Email"
+                                   class="form-label">
+
+                                Correo electrónico
+
+                            </label>
+
+                            <input asp-for="Input.Email"
+                                   class="form-control"
+                                   autocomplete="username"
+                                   placeholder="Introduce tu correo" />
+
+                            <span asp-validation-for="Input.Email"
+                                  class="text-danger">
+                            </span>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label asp-for="Input.Password"
+                                   class="form-label">
+
+                                Contraseña
+
+                            </label>
+
+                            <input asp-for="Input.Password"
+                                   type="password"
+                                   autocomplete="current-password"
+                                   class="form-control"
+                                   placeholder="Introduce tu contraseña" />
+
+                            <span asp-validation-for="Input.Password"
+                                  class="text-danger">
+                            </span>
+
+                        </div>
+
+                        <div class="form-check mb-3">
+
+                            <input asp-for="Input.RememberMe"
+                                   class="form-check-input" />
+
+                            <label asp-for="Input.RememberMe"
+                                   class="form-check-label">
+
+                                Recordarme
+
+                            </label>
+
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-primary w-100">
+
+                            Iniciar sesión
+
+                        </button>
+
+                    </form>
+
+                    <hr />
+
+                    <div class="text-center">
+
+                        <a asp-page="./Register">
+
+                            Crear una cuenta
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

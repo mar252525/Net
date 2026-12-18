@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca360.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+15000fcc89bbef03b495bc70df39dde78f51e513")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+851ee63be49bfd6dfa1de56dee5f94f9af9ac2c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca360.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca360.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
