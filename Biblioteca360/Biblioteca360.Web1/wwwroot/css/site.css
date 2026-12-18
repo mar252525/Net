@@ -5,6 +5,58 @@ body {
     font-family: 'Segoe UI', sans-serif;
 }
 
+/* ====================================
+   PÁGINA DE INICIO
+   ==================================== */
+
+.inicio-portada {
+    padding: 45px 30px;
+    margin-bottom: 30px;
+}
+
+    .inicio-portada h1 {
+        font-size: 36px;
+        font-weight: bold;
+    }
+
+    .inicio-portada p {
+        font-size: 18px;
+    }
+
+.inicio-tarjeta {
+    background-color: white;
+    padding: 28px;
+    border-radius: 12px;
+    border-top: 4px solid #293B78;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    min-height: 200px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .inicio-tarjeta:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(41, 59, 120, 0.15);
+    }
+
+    .inicio-tarjeta h3 {
+        color: #293B78;
+        font-weight: bold;
+        font-size: 22px;
+    }
+
+    .inicio-tarjeta p {
+        color: #64748B;
+        margin-bottom: 25px;
+    }
+
+    .inicio-tarjeta .btn {
+        margin-top: auto;
+    }
+
 /* Catálogo */
 
 .biblioteca-catalogo {
@@ -71,4 +123,227 @@ body {
 
 .biblioteca-nav {
     background-color: #293B78;
+}
+
+/* ====================================
+   PANEL DE ESTADÍSTICAS
+   ==================================== */
+
+.estadistica-tarjeta {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #293B78;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    min-height: 135px;
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .estadistica-tarjeta:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 18px rgba(41, 59, 120, 0.15);
+    }
+
+    .estadistica-tarjeta h6 {
+        font-size: 15px;
+        color: #64748B;
+        font-weight: 600;
+        margin-bottom: 12px;
+    }
+
+.estadistica-numero {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+/* TOTAL DE LIBROS */
+
+.estadistica-azul {
+    border-left-color: #293B78;
+    color: #293B78;
+}
+
+/* DISPONIBLES */
+
+.estadistica-verde {
+    border-left-color: #23754A;
+    color: #23754A;
+}
+
+/* PRESTADOS */
+
+.estadistica-amarillo {
+    border-left-color: #D39E24;
+    color: #B7791F;
+}
+
+/* SOCIOS ACTIVOS */
+
+.estadistica-morado {
+    border-left-color: #7048B5;
+    color: #7048B5;
+}
+
+/* VENCIDOS */
+
+.estadistica-rojo {
+    border-left-color: #DC3545;
+    color: #DC3545;
+}
+
+/* BARRA DE DISPONIBILIDAD */
+
+.progress {
+    border-radius: 20px;
+    background-color: #E5E7EB;
+    overflow: hidden;
+}
+
+/* ESTILOS PARA IMPRIMIR INFORMES */
+
+@media print {
+
+    header,
+    footer,
+    nav,
+    .d-print-none {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+        margin: 0 !important;
+    }
+
+    .biblioteca-panel {
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .biblioteca-encabezado {
+        background: white !important;
+        color: #293B78 !important;
+        padding: 0 !important;
+    }
+
+        .biblioteca-encabezado h1,
+        .biblioteca-encabezado p {
+            color: #293B78 !important;
+        }
+
+    table {
+        width: 100% !important;
+    }
+
+    .badge {
+        color: black !important;
+        background: transparent !important;
+    }
+}
+
+/* ====================================
+   ESTRUCTURA GENERAL DE LA PÁGINA
+   ==================================== */
+
+.biblioteca-body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.biblioteca-contenido {
+    flex: 1 0 auto;
+    padding-bottom: 30px;
+}
+
+/* ====================================
+   FOOTER BIBLIOTECA360
+   ==================================== */
+
+.biblioteca-footer {
+    position: static;
+    flex-shrink: 0;
+    width: 100%;
+    background-color: #293B78;
+    color: #FFFFFF;
+    padding: 22px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+    .biblioteca-footer a {
+        color: #DCE5FF;
+        text-decoration: none;
+    }
+
+        .biblioteca-footer a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+/* DISEÑO PARA DISPOSITIVOS MÓVILES */
+
+@media (max-width: 768px) {
+
+    .biblioteca-footer {
+        text-align: center;
+        padding: 20px 10px;
+    }
+
+        .biblioteca-footer .d-flex {
+            flex-direction: column;
+            gap: 10px;
+        }
+}
+
+/* OCULTAR FOOTER AL IMPRIMIR INFORMES */
+
+@media print {
+
+    .biblioteca-footer {
+        display: none !important;
+    }
+
+    .biblioteca-body {
+        display: block;
+        min-height: 0;
+    }
+}
+
+/* ====================================
+   DISEÑO RESPONSIVE
+   ==================================== */
+
+@media (max-width: 768px) {
+
+    .biblioteca-encabezado {
+        padding: 20px;
+    }
+
+        .biblioteca-encabezado h1 {
+            font-size: 26px;
+        }
+
+    .biblioteca-panel {
+        padding: 15px;
+    }
+
+    .inicio-portada h1 {
+        font-size: 26px;
+    }
+
+    .inicio-tarjeta {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .estadistica-numero {
+        font-size: 30px;
+    }
+
+    .table-responsive .biblioteca-tabla {
+        min-width: 600px;
+    }
 }

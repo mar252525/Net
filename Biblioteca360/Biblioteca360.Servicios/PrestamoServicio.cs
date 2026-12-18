@@ -85,6 +85,20 @@ namespace Biblioteca360.Servicios
                 .ToList();
         }
 
+        // OBTENER HISTORIAL DE PRÉSTAMOS
+
+        public List<Prestamo> ObtenerHistorial()
+        {
+            using var db = new BibliotecaContext();
+
+            return db.Prestamos.AsNoTracking()
+                .Include(p => p.Libro)
+                .Include(p => p.Socio)
+                .OrderByDescending(p => p.FechaPrestamo)
+                .ThenByDescending(p => p.Id)
+                .ToList();
+        }
+
         // REGISTRAR UNA DEVOLUCIÓN
 
         public decimal Devolver(int prestamoId)

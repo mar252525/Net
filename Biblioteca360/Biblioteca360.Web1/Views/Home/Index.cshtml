@@ -1,9 +1,119 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1>Biblioteca360</h1>
-    <p>Sistema de gestión bibliotecaria.</p>
-    <p>Bienvenido a nuestra aplicación web.</p>
+<div class="biblioteca-catalogo table-responsive">
+
+    <div class="biblioteca-encabezado inicio-portada">
+
+        <h1>Bienvenido a Biblioteca360</h1>
+
+        <p>Sistema de gestión bibliotecaria</p>
+
+    </div>
+
+    <div class="row g-4">
+
+        <!-- CATÁLOGO -->
+
+        <div class="col-md-6">
+
+            <div class="inicio-tarjeta">
+
+                <h3>Catálogo de libros</h3>
+
+                <p>
+                    Consulta, registra, modifica
+                    y elimina libros.
+                </p>
+
+                <a asp-controller="Practica"
+                   asp-action="Index"
+                   class="btn btn-biblioteca">
+
+                    Click Aqui
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIOS -->
+
+        <div class="col-md-6">
+
+            <div class="inicio-tarjeta">
+
+                <h3>Gestión de socios</h3>
+
+                <p>
+                    Administra los socios registrados
+                    en la biblioteca.
+                </p>
+
+                <a asp-controller="Socios"
+                   asp-action="Index"
+                   class="btn btn-biblioteca">
+
+                    Click Aqui
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- PRÉSTAMOS -->
+
+        <div class="col-md-6">
+
+            <div class="inicio-tarjeta">
+
+                <h3>Préstamos y devoluciones</h3>
+
+                <p>
+                    Registra préstamos, devoluciones
+                    y calcula multas.
+                </p>
+
+                <a asp-controller="Prestamos"
+                   asp-action="Index"
+                   class="btn btn-biblioteca">
+
+                    Click Aqui
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- PANEL E INFORMES -->
+
+        <div class="col-md-6">
+
+            <div class="inicio-tarjeta">
+
+                <h3>Panel e informes</h3>
+
+                <p>
+                    Consulta las estadísticas
+                    y el historial de préstamos.
+                </p>
+
+                <a asp-controller="Panel"
+                   asp-action="Index"
+                   class="btn btn-biblioteca">
+
+                    Click Aqui
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </div>

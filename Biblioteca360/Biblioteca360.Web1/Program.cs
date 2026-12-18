@@ -19,6 +19,9 @@ builder.Services.AddScoped<SocioServicio>(
 builder.Services.AddScoped<PrestamoServicio>(
     _ => new PrestamoServicio());
 
+builder.Services.AddScoped<EstadisticaServicio>(
+    _ => new EstadisticaServicio());
+
 var app = builder.Build();
 
 // Comprobar la base de datos existente

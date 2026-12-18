@@ -1,0 +1,196 @@
+﻿@model IEnumerable<Biblioteca360.Core.Prestamo>
+
+@{
+    ViewData["Title"] = "Historial de préstamos";
+
+    string estado =
+        ViewData["Estado"]?.ToString() ?? "todos";
+}
+
+<div class="biblioteca-catalogo">
+
+    <div class="biblioteca-encabezado">
+
+        <h1>Historial de préstamos</h1>
+
+        <p>Consulta de préstamos y devoluciones</p>
+
+    </div>
+
+    <div class="biblioteca-panel">
+
+        <!-- FILTROS -->
+
+        <div class="d-flex flex-wrap gap-2 mb-4 d-print-none">
+
+            <a asp-action="Historial"
+               asp-route-estado="todos"
+               class="btn @(estado == "todos"
+                                  ? "btn-primary"
+                                  : "btn-outline-primary")">
+
+                Todos
+
+            </a>
+
+            <a asp-action="Historial"
+               asp-route-estado="activos"
+               class="btn @(estado == "activos"
+                                  ? "btn-primary"
+                                  : "btn-outline-primary")">
+
+                Activos
+
+            </a>
+
+            <a asp-action="Historial"
+               asp-route-estado="devueltos"
+               class="btn @(estado == "devueltos"
+                                  ? "btn-success"
+                                  : "btn-outline-success")">
+
+                Devueltos
+
+            </a>
+
+            <a asp-action="Historial"
+               asp-route-estado="vencidos"
+               class="btn @(estado == "vencidos"
+                                  ? "btn-danger"
+                                  : "btn-outline-danger")">
+
+                Vencidos
+
+            </a>
+
+            <button type="button"
+                    class="btn btn-secondary ms-auto"
+                    onclick="window.print()">
+
+                Imprimir informe
+
+            </button>
+
+        </div>
+
+        <p class="text-muted">
+
+            Filtro: <strong>@estado</strong>
+
+            | Total de registros: <strong>@Model.Count()</strong>
+
+        </p>
+
+        <!-- TABLA DEL HISTORIAL -->
+
+        <div class="table-responsive">
+
+            <table class="table table-striped
+                          align-middle biblioteca-tabla">
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Libro</th>
+                        <th>Socio</th>
+                        <th>Préstamo</th>
+                        <th>Vencimiento</th>
+                        <th>Devolución</th>
+                        <th>Estado</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    @foreach (var prestamo in Model)
+                    {
+                        <tr>
+
+                            <td>@prestamo.Id</td>
+
+                            <td>@prestamo.Libro.Titulo</td>
+
+                            <td>@prestamo.Socio.Nombre</td>
+
+                            <td>
+                                @prestamo.FechaPrestamo.ToString("dd/MM/yyyy")
+                            </td>
+
+                            <td>
+                                @prestamo.FechaVencimiento.ToString("dd/MM/yyyy")
+                            </td>
+
+                            <td>
+
+                                @(prestamo.FechaDevolucion?
+                                                            .ToString("dd/MM/yyyy") ?? "Pendiente")
+
+                        </td>
+
+                            <td>
+
+                            @if (prestamo.FechaDevolucion != null)
+                                {
+                                    <span class="badge bg-primary">
+
+                                        Devuelto
+
+                                    </span>
+                                }
+                                else if (
+                                prestamo.FechaVencimiento.Date
+                                < DateTime.Today)
+                                {
+                                    <span class="badge bg-danger">
+
+                                        Vencido
+
+                                    </span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-success">
+
+                                        En plazo
+
+                                    </span>
+                                }
+
+                            </td>
+
+                        </tr>
+                    }
+
+                    @if (!Model.Any())
+                    {
+                        <tr>
+
+                            <td colspan="7"
+                                class="text-center text-muted">
+
+                                No existen registros para este filtro.
+
+                            </td>
+
+                        </tr>
+                    }
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <a asp-controller="Panel"
+           asp-action="Index"
+           class="btn btn-secondary mt-3 d-print-none">
+
+            Volver al panel
+
+        </a>
+
+    </div>
+
+</div>
