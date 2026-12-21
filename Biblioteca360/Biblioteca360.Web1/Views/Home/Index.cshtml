@@ -2,6 +2,18 @@
     ViewData["Title"] = "Inicio";
 }
 
+@{
+    ViewData["Title"] = "Inicio";
+
+    bool puedeGestionar =
+        User.IsInRole("Administrador") ||
+        User.IsInRole("Bibliotecario");
+
+    bool puedeConsultarInformes =
+        User.IsInRole("Administrador") ||
+        User.IsInRole("Direccion");
+}
+
 <div class="biblioteca-catalogo table-responsive">
 
     <div class="biblioteca-encabezado inicio-portada">
@@ -52,11 +64,17 @@
                     en la biblioteca.
                 </p>
 
-                <a asp-controller="Socios"
-                   asp-action="Index"
-                   class="btn btn-biblioteca">
+                @if (User.IsInRole("Administrador") ||
+                                User.IsInRole("Bibliotecario"))
+                {
+                    <a asp-controller="Socios"
+                       asp-action="Index"
+                       class="btn btn-biblioteca">
 
-                    Click Aqui
+                        Click Aqui
+
+                    </a>
+                }
 
                 </a>
 
@@ -77,14 +95,17 @@
                     y calcula multas.
                 </p>
 
-                <a asp-controller="Prestamos"
-                   asp-action="Index"
-                   class="btn btn-biblioteca">
+                @if (puedeGestionar)
+                {
+                    <a asp-controller="Prestamos"
+                       asp-action="Index"
+                       class="btn btn-biblioteca">
 
-                    Click Aqui
+                        Click Aqui
 
-                </a>
-
+                    </a>
+                }
+                
             </div>
 
         </div>
@@ -102,14 +123,18 @@
                     y el historial de préstamos.
                 </p>
 
-                <a asp-controller="Panel"
-                   asp-action="Index"
-                   class="btn btn-biblioteca">
 
-                    Click Aqui
+                @if (puedeGestionar)
+                {
+                    <a asp-controller="Panel"
+                       asp-action="Index"
+                       class="btn btn-biblioteca">
 
-                </a>
+                        Click Aqui
 
+                    </a>
+                }
+                
             </div>
 
         </div>

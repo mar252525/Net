@@ -4,6 +4,7 @@ using Biblioteca360.Web1.Identidad;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -18,7 +19,14 @@ builder.Services.AddControllersWithViews(opciones =>
 });
 
 // Configurar autorización
-builder.Services.AddAuthorization();
+builder.Services.AddAuthorization(opciones =>
+{
+    opciones.FallbackPolicy =
+        new AuthorizationPolicyBuilder()
+            .RequireAuthenticatedUser()
+            .Build();
+});
+
 
 // ====================================
 // SERVICIOS EXISTENTES DE BIBLIOTECA360
@@ -111,11 +119,23 @@ builder.Services.ConfigureApplicationCookie(opciones =>
         TimeSpan.FromHours(2);
 });
 
-// AUTORIZACIÓN
-
-builder.Services.AddAuthorization();
-
 var app = builder.Build();
+
+// Inicialización de usuarios y roles
+if (app.Configuration.GetValue<bool>("SemillaIdentidad"))
+{
+    if (!app.Environment.IsDevelopment())
+    {
+        throw new InvalidOperationException(
+            "La inicialización solo está permitida en desarrollo");
+    }
+
+    await SemillaIdentidad.CargarAsync(
+        app.Services,
+        app.Configuration);
+
+    return;
+}
 
 // CONSERVAR LA BASE DE DATOS EXISTENTE
 // Comprobar la base de datos existente
@@ -126,6 +146,8 @@ if (!File.Exists(BibliotecaContext.RutaBaseDatos))
 }
 
 // Configurar entorno Http
+
+
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");

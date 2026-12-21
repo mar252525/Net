@@ -2,9 +2,11 @@
 using Biblioteca360.Servicios;
 using Biblioteca360.Web1.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Biblioteca360.Web1.Controllers
 {
+    [Authorize(Roles = "Administrador,Bibliotecario")]    
     public class PracticaController : Controller
     {
         private readonly LibroServicio servicio;
@@ -18,6 +20,7 @@ namespace Biblioteca360.Web1.Controllers
 
         // MOSTRAR Y BUSCAR LIBROS - GET
 
+        [AllowAnonymous]
         [HttpGet]
         public IActionResult Index(string? texto)
         {
@@ -172,6 +175,7 @@ namespace Biblioteca360.Web1.Controllers
 
         // MOSTRAR CONFIRMACIÓN DE ELIMINACIÓN - GET
 
+        [Authorize(Roles = "Administrador")]
         [HttpGet]
         public IActionResult Eliminar(int id)
         {
@@ -191,6 +195,7 @@ namespace Biblioteca360.Web1.Controllers
 
         // CONFIRMAR ELIMINACIÓN - POST
 
+        [Authorize(Roles = "Administrador")]
         [HttpPost]
         [ActionName("Eliminar")]
         [ValidateAntiForgeryToken]

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "QM0iV9Sgg3U=",
+  "dgSpecHash": "u9TgcdfSsN8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Web1\\Biblioteca360.Web1.csproj",
+  "projectFilePath": "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\Biblioteca360.Web1\\Biblioteca360.Web1.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\maris\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\maris\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\8.0.0\\microsoft.aspnetcore.cryptography.internal.8.0.0.nupkg.sha512",

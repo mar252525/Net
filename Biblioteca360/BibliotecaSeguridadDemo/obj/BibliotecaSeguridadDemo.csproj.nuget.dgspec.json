@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj": {}
+    "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj": {}
   },
   "projects": {
-    "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj": {
+    "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj",
+        "projectUniqueName": "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj",
         "projectName": "BibliotecaSeguridadDemo",
-        "projectPath": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj",
+        "projectPath": "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj",
         "packagesPath": "C:\\Users\\maris\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\obj\\",
+        "outputPath": "C:\\Users\\maris\\OneDrive\\Escritorio\\Curso\\3- Nascor\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -98,7 +98,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

@@ -4,9 +4,11 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using System.Globalization;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Biblioteca360.Web1.Controllers
 {
+    [Authorize(Roles = "Administrador,Bibliotecario")]
     public class PrestamosController : Controller
     {
         private readonly PrestamoServicio prestamos;

@@ -1,6 +1,7 @@
 using Biblioteca360.Web1.Models;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Biblioteca360.Web1.Controllers
 {
@@ -13,11 +14,13 @@ namespace Biblioteca360.Web1.Controllers
             _logger = logger;
         }
 
+        [AllowAnonymous]
         public IActionResult Index()
         {
             return View();
         }
 
+        [AllowAnonymous]
         public IActionResult Privacy()
         {
             return View();

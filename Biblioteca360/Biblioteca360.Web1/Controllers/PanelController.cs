@@ -1,8 +1,10 @@
 ﻿using Biblioteca360.Servicios;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Biblioteca360.Web1.Controllers
 {
+    [Authorize(Roles = "Administrador,Direccion")]
     public class PanelController : Controller
     {
         private readonly EstadisticaServicio estadisticas;

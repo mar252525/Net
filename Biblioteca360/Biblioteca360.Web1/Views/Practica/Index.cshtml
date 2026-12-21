@@ -2,6 +2,13 @@
 
 @{
     ViewData["Title"] = "Catálogo de libros";
+
+    bool puedeGestionar =
+        User.IsInRole("Administrador") ||
+        User.IsInRole("Bibliotecario");
+
+    bool puedeEliminar =
+        User.IsInRole("Administrador");
 }
 
 <div class="biblioteca-catalogo table-responsive">
@@ -15,16 +22,30 @@
 
         <div class="mb-4">
 
-            <a asp-controller="Practica"
-               asp-action="Crear"
-               class="btn btn-biblioteca">
-                <i class="bi bi-plus-lg"></i>
-            </a>
+            @if (puedeGestionar)
+            {
+                <a asp-controller="Practica"
+                   asp-action="Crear"
+                   class="btn btn-biblioteca"
+                   title="Nuevo libro"
+                   aria-label="Nuevo libro">
+
+                    <i class="bi bi-plus-lg"></i>
+
+                </a>
+            }
 
             @if (TempData["Aviso"] != null)
             {
                 <div class="alert alert-success">
                     @TempData["Aviso"]
+                </div>
+            }
+
+            @if (TempData["Error"] != null)
+            {
+                <div class="alert alert-danger">
+                    @TempData["Error"]
                 </div>
             }
 
@@ -39,13 +60,17 @@
 
             <div class="col-md-8">
 
-                <label class="form-label">
+                <label class="form-label"
+                       for="texto">
+
                     Buscar por título o autor
+
                 </label>
 
                 <input type="text"
+                       id="texto"
                        name="texto"
-                       value="@ViewData["Texto"]"
+                       value="@(ViewData["Texto"])"
                        class="form-control"
                        placeholder="Introduce el título o autor" />
 
@@ -54,14 +79,22 @@
             <div class="col-md-4 d-flex align-items-end gap-2">
 
                 <button type="submit"
-                        class="btn btn-biblioteca">
+                        class="btn btn-biblioteca"
+                        title="Buscar"
+                        aria-label="Buscar">
+
                     <i class="bi bi-search"></i>
+
                 </button>
 
                 <a asp-controller="Practica"
                    asp-action="Index"
-                   class="btn btn-secondary">
+                   class="btn btn-secondary"
+                   title="Ver todos los libros"
+                   aria-label="Ver todos los libros">
+
                     <i class="bi bi-arrow-clockwise"></i>
+
                 </a>
 
             </div>
@@ -80,14 +113,21 @@
                           table-hover biblioteca-tabla">
 
                 <thead>
+
                     <tr>
                         <th>ID</th>
                         <th>Título</th>
                         <th>Autor</th>
                         <th>Género</th>
                         <th>Año</th>
-                        <th>Operaciones</th>
+
+                        @if (puedeGestionar)
+                        {
+                            <th>Operaciones</th>
+                        }
+
                     </tr>
+
                 </thead>
 
                 <tbody>
@@ -102,23 +142,40 @@
                             <td>@libro.Genero</td>
                             <td>@libro.Anio</td>
 
-                            <td>
+                            @if (puedeGestionar)
+                            {
+                                <td>
 
-                                <a asp-controller="Practica"
-                                   asp-action="Editar"
-                                   asp-route-id="@libro.Id"
-                                   class="btn btn-primary btn-sm">
-                                    <i class="bi bi-pencil-square"></i>
-                                </a>
+                                    <!-- EDITAR: ADMIN Y BIBLIOTECARIO -->
 
-                                <a asp-controller="Practica"
-                                   asp-action="Eliminar"
-                                   asp-route-id="@libro.Id"
-                                   class="btn btn-danger btn-sm">
-                                    <i class="bi bi-trash3"></i>
-                                </a>
+                                    <a asp-controller="Practica"
+                                       asp-action="Editar"
+                                       asp-route-id="@libro.Id"
+                                       class="btn btn-primary btn-sm"
+                                       title="Editar libro"
+                                       aria-label="Editar libro">
 
-                            </td>
+                                        <i class="bi bi-pencil-square"></i>
+
+                                    </a>
+
+                                    <!-- ELIMINAR: SOLO ADMIN -->
+                                    @if (puedeEliminar)
+                                    {
+                                        <a asp-controller="Practica"
+                                           asp-action="Eliminar"
+                                           asp-route-id="@libro.Id"
+                                           class="btn btn-danger btn-sm"
+                                           title="Eliminar libro"
+                                           aria-label="Eliminar libro">
+
+                                            <i class="bi bi-trash3"></i>
+
+                                        </a>
+                                    }
+
+                                </td>
+                            }
 
                         </tr>
                     }
@@ -138,4 +195,4 @@
 
     </div>
 
-</div>
+</div></div>

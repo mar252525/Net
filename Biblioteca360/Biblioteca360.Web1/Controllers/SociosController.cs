@@ -2,9 +2,11 @@
 using Biblioteca360.Servicios;
 using Biblioteca360.Web1.Models;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Biblioteca360.Web1.Controllers
 {
+    [Authorize(Roles = "Administrador,Bibliotecario")]
     public class SociosController : Controller
     {
         private readonly SocioServicio servicio;
