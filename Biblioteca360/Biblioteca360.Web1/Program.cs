@@ -1,13 +1,28 @@
-using Biblioteca360.Servicios;
 using Biblioteca360.Datos;
+using Biblioteca360.Servicios;
+using Biblioteca360.Web1.Identidad;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Configurar MVC
-builder.Services.AddControllersWithViews();
+// ====================================
+// CONFIGURACIÓN DE MVC
+// ====================================
+
+builder.Services.AddControllersWithViews(opciones =>
+{
+    opciones.Filters.Add(
+        new AutoValidateAntiforgeryTokenAttribute());
+});
 
 // Configurar autorización
 builder.Services.AddAuthorization();
+
+// ====================================
+// SERVICIOS EXISTENTES DE BIBLIOTECA360
+// ====================================
 
 // Registrar servicio de libros
 builder.Services.AddScoped<LibroServicio>(
@@ -22,8 +37,87 @@ builder.Services.AddScoped<PrestamoServicio>(
 builder.Services.AddScoped<EstadisticaServicio>(
     _ => new EstadisticaServicio());
 
+// ====================================
+// CONTEXTO DE IDENTIDAD
+// ====================================
+
+builder.Services.AddDbContext<IdentidadContext>(opciones =>
+{
+    opciones.UseSqlite(
+        ConfiguracionIdentidad.Cadena());
+});
+
+// ====================================
+// CONFIGURACIÓN DE IDENTITY
+// ====================================
+
+builder.Services.AddIdentity<IdentityUser, IdentityRole>(
+    opciones =>
+    {
+        // Usuario
+
+        opciones.User.RequireUniqueEmail = true;
+
+        // Contraseña
+
+        opciones.Password.RequiredLength = 12;
+
+        opciones.Password.RequireDigit = true;
+
+        opciones.Password.RequireLowercase = true;
+
+        opciones.Password.RequireUppercase = true;
+
+        opciones.Password.RequireNonAlphanumeric = true;
+
+        // Confirmación
+
+        opciones.SignIn.RequireConfirmedAccount = true;
+
+        // Bloqueo
+
+        opciones.Lockout.AllowedForNewUsers = true;
+
+        opciones.Lockout.MaxFailedAccessAttempts = 5;
+
+        opciones.Lockout.DefaultLockoutTimeSpan =
+            TimeSpan.FromMinutes(5);
+    })
+
+    .AddEntityFrameworkStores<IdentidadContext>()
+
+    .AddDefaultTokenProviders();
+
+// ====================================
+// CONFIGURACIÓN DE LA COOKIE
+// ====================================
+
+builder.Services.ConfigureApplicationCookie(opciones =>
+{
+    opciones.Cookie.Name = ".Biblioteca360.Identity";
+
+    opciones.LoginPath = "/Cuenta/Entrar";
+
+    opciones.AccessDeniedPath = "/Cuenta/Denegado";
+
+    opciones.Cookie.HttpOnly = true;
+
+    opciones.Cookie.SecurePolicy =
+        CookieSecurePolicy.Always;
+
+    opciones.Cookie.SameSite = SameSiteMode.Lax;
+
+    opciones.ExpireTimeSpan =
+        TimeSpan.FromHours(2);
+});
+
+// AUTORIZACIÓN
+
+builder.Services.AddAuthorization();
+
 var app = builder.Build();
 
+// CONSERVAR LA BASE DE DATOS EXISTENTE
 // Comprobar la base de datos existente
 if (!File.Exists(BibliotecaContext.RutaBaseDatos))
 {
@@ -31,7 +125,7 @@ if (!File.Exists(BibliotecaContext.RutaBaseDatos))
         "No se encuentra la base de datos Biblioteca360");
 }
 
-// Configurar entorno
+// Configurar entorno Http
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
@@ -44,6 +138,9 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
+// SEGURIDAD
+
+app.UseAuthentication();
 app.UseAuthorization();
 
 // Configurar rutas
