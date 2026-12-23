@@ -1,10 +1,11 @@
 using Biblioteca360.Datos;
 using Biblioteca360.Servicios;
 using Biblioteca360.Web1.Identidad;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.AspNetCore.Authorization;
+using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -18,7 +19,9 @@ builder.Services.AddControllersWithViews(opciones =>
         new AutoValidateAntiforgeryTokenAttribute());
 });
 
-// Configurar autorización
+// ====================================
+// AUTORIZACIÓN GLOBAL
+// ====================================
 builder.Services.AddAuthorization(opciones =>
 {
     opciones.FallbackPolicy =
@@ -78,11 +81,11 @@ builder.Services.AddIdentity<IdentityUser, IdentityRole>(
 
         opciones.Password.RequireNonAlphanumeric = true;
 
-        // Confirmación
+        // Confirmación de Cuenta
 
         opciones.SignIn.RequireConfirmedAccount = true;
 
-        // Bloqueo
+        // Bloqueo de  Cuenta
 
         opciones.Lockout.AllowedForNewUsers = true;
 
@@ -117,11 +120,75 @@ builder.Services.ConfigureApplicationCookie(opciones =>
 
     opciones.ExpireTimeSpan =
         TimeSpan.FromHours(2);
+
+    // NUEVO: USUARIO NO AUTENTICADO
+
+    opciones.Events.OnRedirectToLogin = contexto =>
+    {
+        if (contexto.Request.Path.StartsWithSegments("/api"))
+        {
+            contexto.Response.StatusCode =
+                StatusCodes.Status401Unauthorized;
+        }
+        else
+        {
+            contexto.Response.Redirect(
+                contexto.RedirectUri);
+        }
+
+        return Task.CompletedTask;
+    };
+
+    // NUEVO: USUARIO SIN PERMISOS
+
+    opciones.Events.OnRedirectToAccessDenied = contexto =>
+    {
+        if (contexto.Request.Path.StartsWithSegments("/api"))
+        {
+            contexto.Response.StatusCode =
+                StatusCodes.Status403Forbidden;
+        }
+        else
+        {
+            contexto.Response.Redirect(
+                contexto.RedirectUri);
+        }
+
+        return Task.CompletedTask;
+    };
+});
+
+
+// ====================================
+// NUEVO: CONFIGURACIÓN DE SWAGGER
+// ====================================
+
+builder.Services.AddEndpointsApiExplorer();
+
+builder.Services.AddSwaggerGen(opciones =>
+{
+    opciones.SwaggerDoc("v1", new OpenApiInfo
+    {
+        Title = "Biblioteca360 API",
+
+        Version = "v1",
+
+        Description = "API REST de Biblioteca360"
+    });
+
+    // Mostrar únicamente los controladores API
+
+    opciones.DocInclusionPredicate(
+        (nombreDocumento, descripcionApi) =>
+            descripcionApi.GroupName == nombreDocumento);
 });
 
 var app = builder.Build();
 
-// Inicialización de usuarios y roles
+// ====================================
+// INICIALIZACIÓN DE USUARIOS Y ROLES
+// ====================================
+
 if (app.Configuration.GetValue<bool>("SemillaIdentidad"))
 {
     if (!app.Environment.IsDevelopment())
@@ -137,17 +204,18 @@ if (app.Configuration.GetValue<bool>("SemillaIdentidad"))
     return;
 }
 
-// CONSERVAR LA BASE DE DATOS EXISTENTE
-// Comprobar la base de datos existente
+// ====================================
+// CONSERVAR LA BASE DE DATOS ORIGINAL
+// ====================================
 if (!File.Exists(BibliotecaContext.RutaBaseDatos))
 {
     throw new FileNotFoundException(
         "No se encuentra la base de datos Biblioteca360");
 }
 
-// Configurar entorno Http
-
-
+// ====================================
+// CONFIGURACIÓN DEL ENTORNO
+// ====================================
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
@@ -156,16 +224,40 @@ if (!app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+// ====================================
+// NUEVO: ACTIVAR SWAGGER
+// ====================================
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+
+    app.UseSwaggerUI(opciones =>
+    {
+        opciones.SwaggerEndpoint(
+            "/swagger/v1/swagger.json",
+            "Biblioteca360 API v1");
+    });
+}
+
 app.UseStaticFiles();
 
-app.UseRouting();
-
+// ====================================
 // SEGURIDAD
+// ====================================
+app.UseRouting();
 
 app.UseAuthentication();
 app.UseAuthorization();
 
-// Configurar rutas
+// ====================================
+// NUEVO: RUTAS DE LA API
+// ====================================
+app.MapControllers();
+
+// ====================================
+// RUTAS EXISTENTES DE MVC
+// ====================================
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");

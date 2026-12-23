@@ -59,10 +59,12 @@ namespace Biblioteca360.Servicios
 
             return libros.Where(l =>
                 l.Titulo.Contains(
-                    texto, StringComparison.OrdinalIgnoreCase)
+                    texto, 
+                    StringComparison.OrdinalIgnoreCase)
                 ||
                 l.Autor.Contains(
-                    texto, StringComparison.OrdinalIgnoreCase))
+                    texto, 
+                    StringComparison.OrdinalIgnoreCase))
                 .ToList();
         }
 

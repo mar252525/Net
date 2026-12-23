@@ -9,93 +9,93 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = Biblioteca360.Web1
 build_property.RootNamespace = Biblioteca360.Web1
-build_property.ProjectDir = C:\Users\maris\OneDrive\Escritorio\Curso\3- Nascor\Net\Biblioteca360\Biblioteca360.Web1\
+build_property.ProjectDir = C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\maris\OneDrive\Escritorio\Curso\3- Nascor\Net\Biblioteca360\Biblioteca360.Web1
+build_property.MSBuildProjectDirectory = C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Cuenta/Denegado.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Cuenta/Denegado.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXERlbmVnYWRvLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Cuenta/Entrar.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Cuenta/Entrar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ3VlbnRhXEVudHJhci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Home/Index.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Home/Privacy.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Panel/Historial.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Panel/Historial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFuZWxcSGlzdG9yaWFsLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Panel/Index.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Panel/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFuZWxcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Crear.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Crear.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2FcQ3JlYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Editar.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Editar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2FcRWRpdGFyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Eliminar.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Eliminar.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2FcRWxpbWluYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Index.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Practica/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJhY3RpY2FcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Prestamos/Crear.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Prestamos/Crear.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc3RhbW9zXENyZWFyLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Prestamos/Index.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Prestamos/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJlc3RhbW9zXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/Error.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/_LoginPartial.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/_LoginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Socios/Formulario.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Socios/Formulario.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29jaW9zXEZvcm11bGFyaW8uY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Socios/Index.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Socios/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU29jaW9zXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/_ViewImports.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/_ViewStart.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/maris/OneDrive/Escritorio/Curso/3- Nascor/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/_Layout.cshtml]
+[C:/Users/maris/Desktop/Curso/03. Nascor.net/Net/Biblioteca360/Biblioteca360.Web1/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-1tkzrbi89j
