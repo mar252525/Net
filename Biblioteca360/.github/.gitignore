@@ -1,0 +1,31 @@
+# Archivos generados por Visual Studio
+
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Bases de datos SQLite
+
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Entornos virtuales Python
+
+.venv/
+__pycache__/
+
+# Secretos y certificados
+
+.env
+.env.*
+secrets.json
+*.pfx
+*.p12
