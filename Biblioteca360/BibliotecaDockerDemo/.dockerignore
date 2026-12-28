@@ -1,0 +1,24 @@
+﻿# Archivos de compilación
+**/bin/
+**/obj/
+
+# Configuración de desarrollo
+**/.vs/
+**/.vscode/
+**/.git/
+**/*.user
+**/*.suo
+
+# Bases de datos
+**/*.db
+**/*.db-wal
+**/*.db-shm
+
+# Certificados
+**/*.pfx
+**/*.pem
+
+# Variables privadas y secretos
+**/.env
+**/.env.*
+**/secrets.json

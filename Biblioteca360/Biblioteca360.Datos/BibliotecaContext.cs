@@ -14,10 +14,30 @@ namespace Biblioteca360.Datos
         public DbSet<Socio> Socios => Set<Socio>();
         public DbSet<Prestamo> Prestamos => Set<Prestamo>();
 
-        public static string RutaBaseDatos => Path.Combine(
-            Environment.GetFolderPath(
-                Environment.SpecialFolder.LocalApplicationData),
-            "Biblioteca360", "biblioteca.db");
+        //public static string RutaBaseDatos => Path.Combine(
+        //    Environment.GetFolderPath(
+        //        Environment.SpecialFolder.LocalApplicationData),
+        //    "Biblioteca360", "biblioteca.db");
+
+        public static string RutaBaseDatos
+        {
+            get
+            {
+                var ruta = Environment.GetEnvironmentVariable(
+                    "Biblioteca__RutaDatos");
+
+                if (!string.IsNullOrWhiteSpace(ruta))
+                {
+                    return Path.GetFullPath(ruta);
+                }
+
+                return Path.Combine(
+                    Environment.GetFolderPath(
+                        Environment.SpecialFolder.LocalApplicationData),
+                    "Biblioteca360",
+                    "biblioteca.db");
+            }
+        }
 
         protected override void OnConfiguring(
             DbContextOptionsBuilder options)

@@ -6,6 +6,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
+using Microsoft.AspNetCore.DataProtection;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -182,6 +183,28 @@ builder.Services.AddSwaggerGen(opciones =>
         (nombreDocumento, descripcionApi) =>
             descripcionApi.GroupName == nombreDocumento);
 });
+
+// Persistencia de claves de seguridad en Docker
+
+var rutaClaves = Environment.GetEnvironmentVariable(
+    "Biblioteca__RutaClaves");
+
+if (!string.IsNullOrWhiteSpace(rutaClaves))
+{
+    builder.Services.AddDataProtection()
+        .PersistKeysToFileSystem(
+            new DirectoryInfo(rutaClaves))
+        .SetApplicationName("Biblioteca360Web");
+}
+
+if (!string.IsNullOrWhiteSpace(
+    Environment.GetEnvironmentVariable(
+        "Biblioteca__RutaIdentidad"))
+    && !File.Exists(ConfiguracionIdentidad.RutaIdentidad))
+{
+    throw new FileNotFoundException(
+        "No se encuentra la base de datos de Identity");
+}
 
 var app = builder.Build();
 

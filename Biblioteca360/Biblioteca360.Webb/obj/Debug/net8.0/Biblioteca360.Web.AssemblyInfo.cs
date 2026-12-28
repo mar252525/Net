@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca360.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+68c4870fb09ba7a0f228269aa314271055d77bef")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72211db73272f804f2519eed9484cccf726c33a1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca360.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca360.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -25,6 +25,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BibliotecaSeguridadDemo", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BibliotecaApiDemo", "BibliotecaApiDemo\BibliotecaApiDemo.csproj", "{944A5C0A-B0FC-48C4-8D2C-8E1DE87FCA51}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BibliotecaDockerDemo", "BibliotecaDockerDemo\BibliotecaDockerDemo.csproj", "{A6CDC0B5-0D3D-4456-A7BC-FB745B704EB2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -75,6 +77,10 @@ Global
 		{944A5C0A-B0FC-48C4-8D2C-8E1DE87FCA51}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{944A5C0A-B0FC-48C4-8D2C-8E1DE87FCA51}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{944A5C0A-B0FC-48C4-8D2C-8E1DE87FCA51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6CDC0B5-0D3D-4456-A7BC-FB745B704EB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6CDC0B5-0D3D-4456-A7BC-FB745B704EB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6CDC0B5-0D3D-4456-A7BC-FB745B704EB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6CDC0B5-0D3D-4456-A7BC-FB745B704EB2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
