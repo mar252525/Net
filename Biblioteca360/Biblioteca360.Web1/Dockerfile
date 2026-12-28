@@ -1,4 +1,4 @@
-﻿# ETAPA 1: COMPILACIÓN Y PUBLICACIÓN
+﻿# ETAPA 1: COMPILACIÓN
 
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 
@@ -6,10 +6,7 @@ WORKDIR /src
 
 COPY . .
 
-RUN dotnet publish Biblioteca360.Web1/Biblioteca360.Web1.csproj \
-    -c Release \
-    -o /app/publish
-
+RUN dotnet publish Biblioteca360.Web1/Biblioteca360.Web1.csproj -c Release -o /app/publish
 
 # ETAPA 2: EJECUCIÓN
 
@@ -19,9 +16,7 @@ WORKDIR /app
 
 COPY --from=build /app/publish .
 
-RUN mkdir -p /datos /claves \
-    && chown app:app /datos /claves \
-    && chmod 700 /claves
+RUN mkdir -p /datos /claves && chown app:app /datos /claves && chmod 700 /claves
 
 EXPOSE 8443
 

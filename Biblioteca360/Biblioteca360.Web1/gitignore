@@ -1,0 +1,87 @@
+# Biblioteca360 / ASP.NET Core .NET 8
+# Recomendado en la raíz de la solución, junto a Biblioteca360.sln.
+# Si ya existe un .gitignore, combinar las reglas sin perder las existentes.
+
+# Compilación, publicación y pruebas
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+artifacts/
+publish/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+*.binlog
+
+# Visual Studio y otros IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.sln.iml
+.idea/
+
+# Archivos temporales y registros locales
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets.json
+appsettings.Local.json
+appsettings.*.local.json
+*.pfx
+*.p12
+*.key
+*.pem
+*.keystore
+*.jks
+
+# SQLite: bases y archivos auxiliares
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db.bak
+*.sqlite.bak
+*.sqlite3.bak
+
+# Datos Docker / copias locales y claves de seguridad
+docker-datos/
+docker-lab/
+Biblioteca360DockerLab/
+certs/
+claves/
+DataProtection-Keys/
+backups/
+key-*.xml
+
+# Dependencias descargadas localmente
+node_modules/
+
+# Conservar el código y configuración reproducible:
+# Dockerfile, compose.yaml, .dockerignore, README.md, .csproj,
+# archivos .sln, migraciones EF Core y appsettings sin secretos.
+# No ignorar wwwroot: contiene los recursos del sitio web.

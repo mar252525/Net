@@ -278,3 +278,4 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1\obj\Debug\net8.0\Biblioteca360.Web1.pdb
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1\obj\Debug\net8.0\Biblioteca360.Web1.genruntimeconfig.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1\obj\Debug\net8.0\ref\Biblioteca360.Web1.dll
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\Biblioteca360.Web1\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
