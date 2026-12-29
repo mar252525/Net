@@ -1,0 +1,36 @@
+name: biblioteca-cloud
+
+services:
+
+  sql:
+
+    image: mcr.microsoft.com/mssql/server:2022-latest
+
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Developer
+      MSSQL_SA_PASSWORD: "${BIBLIO_SA:?Falta clave SA}"
+
+    ports:
+      - "127.0.0.1:14330:1433"
+
+    volumes:
+      - sql-data:/var/opt/mssql
+
+  azurite:
+
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+
+    command: azurite-blob --blobHost 0.0.0.0 --blobPort 10000 --disableProductStyleUrl --location /data
+
+    ports:
+      - "127.0.0.1:10000:10000"
+
+    volumes:
+      - blob-data:/data
+
+volumes:
+
+  sql-data:
+
+  blob-data:

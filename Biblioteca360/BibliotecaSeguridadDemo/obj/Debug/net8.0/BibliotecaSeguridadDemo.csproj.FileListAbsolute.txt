@@ -261,6 +261,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSegurida
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\Bibliote.1604C17D.Up2Date
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\BibliotecaSeguridadDemo.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaSeguridadDemo\obj\Debug\net8.0\refint\BibliotecaSeguridadDemo.dll

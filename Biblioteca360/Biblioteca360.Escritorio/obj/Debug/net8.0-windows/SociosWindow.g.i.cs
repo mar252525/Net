@@ -84,7 +84,7 @@ namespace Biblioteca360.Escritorio {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Biblioteca360.Escritorio;V1.0.0.0;component/socioswindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Biblioteca360.Escritorio;component/socioswindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\SociosWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

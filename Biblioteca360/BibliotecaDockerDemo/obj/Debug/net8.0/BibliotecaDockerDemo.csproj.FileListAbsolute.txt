@@ -21,6 +21,7 @@ C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDe
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\BibliotecaDockerDemo.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\refint\BibliotecaDockerDemo.dll
 C:\Users\maris\Desktop\Curso\03. Nascor.net\Net\Biblioteca360\BibliotecaDockerDemo\obj\Debug\net8.0\BibliotecaDockerDemo.pdb

@@ -12,11 +12,33 @@ namespace Biblioteca360.Servicios
 {
     public class SocioServicio
     {
+        private readonly IDbContextFactory<BibliotecaContext>? fabrica;
+
+        public SocioServicio()
+        {
+        }
+
+        public SocioServicio(
+            IDbContextFactory<BibliotecaContext> fabrica)
+        {
+            this.fabrica = fabrica;
+        }
+
+        private BibliotecaContext CrearContexto()
+        {
+            if (fabrica != null)
+            {
+                return fabrica.CreateDbContext();
+            }
+
+            return new BibliotecaContext();
+        }
         // OBTENER TODOS LOS SOCIOS
 
         public List<Socio> ObtenerTodos()
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             return db.Socios.AsNoTracking()
                 .OrderBy(s => s.Nombre)
@@ -27,7 +49,8 @@ namespace Biblioteca360.Servicios
 
         public List<Socio> ObtenerActivos()
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             return db.Socios.AsNoTracking()
                 .Where(s => s.Activo)
@@ -39,7 +62,8 @@ namespace Biblioteca360.Servicios
 
         public Socio? Obtener(int id)
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             return db.Socios.AsNoTracking()
                 .SingleOrDefault(s => s.Id == id);
@@ -65,7 +89,8 @@ namespace Biblioteca360.Servicios
         {
             Validar(socio);
 
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             socio.Nombre = socio.Nombre.Trim();
             socio.Correo = socio.Correo.Trim();
@@ -107,7 +132,8 @@ namespace Biblioteca360.Servicios
         {
             Validar(socio);
 
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             var existente = db.Socios.Find(socio.Id)
                 ?? throw new InvalidOperationException(
@@ -124,7 +150,8 @@ namespace Biblioteca360.Servicios
 
         public void CambiarEstado(int id, bool activo)
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             var socio = db.Socios.Find(id)
                 ?? throw new InvalidOperationException(

@@ -1,54 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{43A6B21F-E822-4FEC-8AFD-94607B7BDF00}|BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj|c:\\users\\maris\\desktop\\curso\\03. nascor.net\\net\\biblioteca360\\bibliotecaseguridaddemo\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{43A6B21F-E822-4FEC-8AFD-94607B7BDF00}|BibliotecaSeguridadDemo\\BibliotecaSeguridadDemo.csproj|solutionrelative:bibliotecaseguridaddemo\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}|Biblioteca360.Web1\\Biblioteca360.Web1.csproj|c:\\users\\maris\\desktop\\curso\\03. nascor.net\\net\\biblioteca360\\biblioteca360.web1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E15EBBEE-76FD-4D58-9F2C-CF8B186106E8}|Biblioteca360.Web1\\Biblioteca360.Web1.csproj|solutionrelative:biblioteca360.web1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "README.md",
-              "DocumentMoniker": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\README.md",
-              "RelativeDocumentMoniker": "BibliotecaSeguridadDemo\\README.md",
-              "ToolTip": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\BibliotecaSeguridadDemo\\README.md",
-              "RelativeToolTip": "BibliotecaSeguridadDemo\\README.md",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAFQAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-12-28T18:49:20.584Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Web1\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Biblioteca360.Web1\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\maris\\Desktop\\Curso\\03. Nascor.net\\Net\\Biblioteca360\\Biblioteca360.Web1\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Biblioteca360.Web1\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-28T18:42:03.957Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }

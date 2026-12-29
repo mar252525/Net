@@ -9,6 +9,27 @@ namespace Biblioteca360.Servicios
 {
     public class LibroServicio
     {
+
+        private readonly IDbContextFactory<BibliotecaContext>? fabrica;
+
+        // Constructor para la aplicación de escritorio
+        public LibroServicio()
+        {
+        }
+
+        // Constructor para la aplicación web
+        public LibroServicio(
+            IDbContextFactory<BibliotecaContext> fabrica)
+        {
+            this.fabrica = fabrica;
+        }
+
+        // Método encargado de crear el contexto
+        private BibliotecaContext CrearContexto()
+        {
+            return fabrica?.CreateDbContext()
+                ?? new BibliotecaContext();
+        }
         // INICIALIZAR BASE DE DATOS
         // Para la aplicación de escritorio y consola
 
@@ -21,7 +42,8 @@ namespace Biblioteca360.Servicios
 
         public List<Libro> ObtenerTodos()
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             return db.Libros.AsNoTracking()
                 .OrderBy(l => l.Titulo)
@@ -32,7 +54,8 @@ namespace Biblioteca360.Servicios
 
         public Libro? Obtener(int id)
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             return db.Libros.AsNoTracking()
                 .SingleOrDefault(l => l.Id == id);
@@ -72,7 +95,8 @@ namespace Biblioteca360.Servicios
 
         public List<Libro> ObtenerDisponibles()
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             return db.Libros.AsNoTracking()
                 .Where(l => !db.Prestamos.Any(p =>
@@ -88,7 +112,8 @@ namespace Biblioteca360.Servicios
         {
             Validar(libro);
 
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             libro.Titulo = libro.Titulo.Trim();
             libro.Autor = libro.Autor.Trim();
@@ -104,7 +129,8 @@ namespace Biblioteca360.Servicios
         {
             Validar(libro);
 
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             var existente = db.Libros.Find(libro.Id)
                 ?? throw new InvalidOperationException(
@@ -122,7 +148,8 @@ namespace Biblioteca360.Servicios
 
         public void Eliminar(int id)
         {
-            using var db = new BibliotecaContext();
+            //using var db = new BibliotecaContext();
+            using var db = CrearContexto();
 
             // Comprobar si tiene historial de préstamos
 

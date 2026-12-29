@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Biblioteca360.Servicios")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+921d5f9300768f98ff91624a1c3bd77f19e6b13c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a97aaa759606bdec8c26e5bf445ee0c4bcb7ebc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Biblioteca360.Servicios")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Biblioteca360.Servicios")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

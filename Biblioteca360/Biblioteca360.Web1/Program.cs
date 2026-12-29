@@ -1,12 +1,13 @@
 using Biblioteca360.Datos;
 using Biblioteca360.Servicios;
+using Biblioteca360.Web1;
 using Biblioteca360.Web1.Identidad;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
-using Microsoft.AspNetCore.DataProtection;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -31,23 +32,40 @@ builder.Services.AddAuthorization(opciones =>
             .Build();
 });
 
+// ====================================
+// BASE DE DATOS DE NEGOCIO - SQL SERVER
+// ====================================
+
+builder.Services.AddDbContextFactory<BibliotecaContext>(
+    opciones =>
+    {
+        opciones.UseSqlServer(
+            ConfiguracionSql.Cadena());
+    });
 
 // ====================================
 // SERVICIOS EXISTENTES DE BIBLIOTECA360
 // ====================================
 
 // Registrar servicio de libros
-builder.Services.AddScoped<LibroServicio>(
-    _ => new LibroServicio());
+//builder.Services.AddScoped<LibroServicio>(
+//    _ => new LibroServicio());
 
-builder.Services.AddScoped<SocioServicio>(
-    _ => new SocioServicio());
+//builder.Services.AddScoped<SocioServicio>(
+//    _ => new SocioServicio());
 
-builder.Services.AddScoped<PrestamoServicio>(
-    _ => new PrestamoServicio());
+//builder.Services.AddScoped<PrestamoServicio>(
+//    _ => new PrestamoServicio());
 
-builder.Services.AddScoped<EstadisticaServicio>(
-    _ => new EstadisticaServicio());
+//builder.Services.AddScoped<EstadisticaServicio>(
+//    _ => new EstadisticaServicio());
+builder.Services.AddScoped<LibroServicio>();
+
+builder.Services.AddScoped<SocioServicio>();
+
+builder.Services.AddScoped<PrestamoServicio>();
+
+builder.Services.AddScoped<EstadisticaServicio>();
 
 // ====================================
 // CONTEXTO DE IDENTIDAD

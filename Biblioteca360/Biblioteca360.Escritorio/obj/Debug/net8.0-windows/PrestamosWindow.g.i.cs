@@ -76,7 +76,7 @@ namespace Biblioteca360.Escritorio {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/Biblioteca360.Escritorio;V1.0.0.0;component/prestamoswindow.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/Biblioteca360.Escritorio;component/prestamoswindow.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\PrestamosWindow.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

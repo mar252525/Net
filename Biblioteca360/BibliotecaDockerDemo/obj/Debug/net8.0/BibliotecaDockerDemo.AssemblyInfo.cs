@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BibliotecaDockerDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72211db73272f804f2519eed9484cccf726c33a1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a97aaa759606bdec8c26e5bf445ee0c4bcb7ebc")]
 [assembly: System.Reflection.AssemblyProductAttribute("BibliotecaDockerDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BibliotecaDockerDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

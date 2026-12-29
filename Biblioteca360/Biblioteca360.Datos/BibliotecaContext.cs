@@ -19,6 +19,16 @@ namespace Biblioteca360.Datos
         //        Environment.SpecialFolder.LocalApplicationData),
         //    "Biblioteca360", "biblioteca.db");
 
+        public BibliotecaContext()
+        {
+        }
+
+        public BibliotecaContext(
+            DbContextOptions<BibliotecaContext> options)
+            : base(options)
+        {
+        }
+
         public static string RutaBaseDatos
         {
             get
@@ -39,9 +49,24 @@ namespace Biblioteca360.Datos
             }
         }
 
+        //protected override void OnConfiguring(
+        //    DbContextOptionsBuilder options)
+        //{
+        //    Directory.CreateDirectory(
+        //        Path.GetDirectoryName(RutaBaseDatos)!);
+
+        //    options.UseSqlite(
+        //        $"Data Source={RutaBaseDatos};Foreign Keys=True");
+        //}
+
         protected override void OnConfiguring(
-            DbContextOptionsBuilder options)
+    DbContextOptionsBuilder options)
         {
+            if (options.IsConfigured)
+            {
+                return;
+            }
+
             Directory.CreateDirectory(
                 Path.GetDirectoryName(RutaBaseDatos)!);
 
@@ -59,9 +84,18 @@ namespace Biblioteca360.Datos
                 .WithMany().HasForeignKey(p => p.SocioId)
                 .OnDelete(DeleteBehavior.Restrict);
 
+            //m.Entity<Prestamo>().HasIndex(p => p.LibroId)
+            //    .IsUnique()
+            //    .HasFilter("\"FechaDevolucion\" IS NULL");
+
             m.Entity<Prestamo>().HasIndex(p => p.LibroId)
                 .IsUnique()
-                .HasFilter("\"FechaDevolucion\" IS NULL");
+                .HasFilter(
+                    Database.IsSqlServer()
+                        ? "[FechaDevolucion] IS NULL"
+                        : "\"FechaDevolucion\" IS NULL");
         }
+
     }
+
 }
