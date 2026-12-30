@@ -90,6 +90,26 @@
                             </a>
                         </li>
 
+                        @* NUEVO: INFORMES CLOUD *@
+
+                        @if (User.IsInRole("Administrador") ||
+                                                User.IsInRole("Direccion"))
+                        {
+                            <li class="nav-item">
+
+                                <a class="nav-link text-white"
+                                   asp-controller="InformesBlob"
+                                   asp-action="Index">
+
+                                    <i class="bi bi-cloud-arrow-up"></i>
+
+                                    Informes Cloud
+
+                                </a>
+
+                            </li>
+                        }
+
                         <li class="nav-item">
                             <a class="nav-link text-white"
                                asp-area="" asp-controller="Home"

@@ -181,5 +181,40 @@ namespace Biblioteca360.Servicios
                     "Título y autor son obligatorios");
             }
         }
+
+        // Modelo de datos para el informe del catálogo
+
+        public record FilaInforme(
+            int Id,
+            string Titulo,
+            string Autor,
+            string Genero,
+            int Anio,
+            bool Disponible
+        );
+
+        // Obtener el catálogo para el informe JSON
+
+        public List<FilaInforme> ObtenerCatalogoInforme()
+        {
+            using var db = CrearContexto();
+
+            return db.Libros
+                .AsNoTracking()
+                .OrderBy(l => l.Titulo)
+                .ThenBy(l => l.Id)
+                .Select(l => new FilaInforme(
+                    l.Id,
+                    l.Titulo,
+                    l.Autor,
+                    l.Genero,
+                    l.Anio,
+
+                    !db.Prestamos.Any(p =>
+                        p.LibroId == l.Id &&
+                        p.FechaDevolucion == null)
+                ))
+                .ToList();
+        }
     }
 }

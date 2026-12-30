@@ -8,6 +8,8 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
+using Azure.Storage.Blobs;
+using Biblioteca360.Web1.Servicios;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -224,7 +226,49 @@ if (!string.IsNullOrWhiteSpace(
         "No se encuentra la base de datos de Identity");
 }
 
+// =====================================
+// CONFIGURACIÓN DE AZURE BLOB / AZURITE
+// =====================================
+
+builder.Services.AddSingleton<BlobContainerClient>(
+    sp =>
+    {
+        var cadena = Environment.GetEnvironmentVariable(
+            "BIBLIO_BLOB");
+
+        if (string.IsNullOrWhiteSpace(cadena))
+        {
+            throw new InvalidOperationException(
+                "Falta la variable BIBLIO_BLOB");
+        }
+
+        return new BlobContainerClient(
+            cadena,
+            "informes");
+    });
+
+// Registrar el servicio de informes
+
+builder.Services.AddScoped<InformeBlobServicio>();
+
 var app = builder.Build();
+
+// =====================================
+// CARGAR DATOS INICIALES DE SQL SERVER
+// =====================================
+
+if (app.Configuration.GetValue<bool>("Semilla"))
+{
+    if (!app.Environment.IsDevelopment())
+    {
+        throw new InvalidOperationException(
+            "La carga de datos solo está permitida en desarrollo");
+    }
+
+    SemillaCloud.Cargar(app.Services);
+
+    return;
+}
 
 // ====================================
 // INICIALIZACIÓN DE USUARIOS Y ROLES
@@ -252,6 +296,17 @@ if (!File.Exists(BibliotecaContext.RutaBaseDatos))
 {
     throw new FileNotFoundException(
         "No se encuentra la base de datos Biblioteca360");
+}
+
+// ====================================
+// Mantener la comprobación de Identity
+// ====================================
+
+if (!File.Exists(
+        ConfiguracionIdentidad.RutaIdentidad))
+{
+    throw new FileNotFoundException(
+        "No se encuentra la base de datos de Identity");
 }
 
 // ====================================

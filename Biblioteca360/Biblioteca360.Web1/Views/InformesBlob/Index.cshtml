@@ -1,0 +1,113 @@
+﻿@{
+    ViewData["Title"] = "Informes en la nube";
+}
+
+<div class="biblioteca-catalogo">
+
+    <!-- Cabecera -->
+
+    <div class="biblioteca-encabezado">
+
+        <h1>
+            <i class="bi bi-cloud-arrow-up"></i>
+            Informes en la nube
+        </h1>
+
+        <p>Generación de informes del catálogo</p>
+
+    </div>
+
+    <!-- Panel principal -->
+
+    <div class="biblioteca-panel">
+
+        @if (ViewData["Error"] is string error)
+        {
+            <div class="alert alert-danger" role="alert">
+
+                <i class="bi bi-exclamation-triangle"></i>
+
+                @error
+
+            </div>
+        }
+
+        <div class="row align-items-center mb-4">
+
+            <div class="col-auto">
+
+                <i class="bi bi-cloud-arrow-up
+                          text-primary display-4"></i>
+
+            </div>
+
+            <div class="col">
+
+                <h2 class="h4">
+                    Exportar catálogo de libros
+                </h2>
+
+                <p class="text-muted mb-0">
+
+                    Genera un informe JSON con los libros
+                    y su disponibilidad.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <hr />
+
+        <div class="mb-3">
+
+            <i class="bi bi-filetype-json text-success"></i>
+
+            Formato JSON
+
+        </div>
+
+        <div class="mb-4">
+
+            <i class="bi bi-lock-fill text-success"></i>
+
+            Almacenamiento privado en Azurite
+
+        </div>
+
+        <!-- Formulario para generar el informe -->
+
+        <form asp-controller="InformesBlob"
+              asp-action="Generar"
+              asp-antiforgery="true"
+              method="post">
+
+            <button type="submit"
+                    class="btn btn-success">
+
+                <i class="bi bi-download"></i>
+
+                Generar y descargar informe
+
+            </button>
+
+        </form>
+
+        <div class="mt-4">
+
+            <a asp-controller="Home"
+               asp-action="Index"
+               class="btn btn-secondary">
+
+                <i class="bi bi-arrow-left"></i>
+
+                Volver al inicio
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
